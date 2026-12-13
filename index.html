@@ -1,0 +1,1386 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0a1020">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="النسخة التجريبية العامة من مسمّينك — معرفة وتحليل وخصوصية بوضوح وشفافية.">
+  <link rel="icon" type="image/svg+xml" href="./assets/msammeenek-app-icon.svg">
+  <meta property="og:image" content="./assets/msammeenek-app-icon.svg">
+  <title>مسمّينك | MSAMEENEK — معرفة • تحليل • حماية</title>
+  <style>
+:root{--bg:#080D20;--panel:#111a31;--panel2:#172440;--line:rgba(154,168,196,.20);--text:#F5F7FC;--muted:#9AA8C4;--blue:#167BFA;--cyan:#17DDF2;--violet:#8745E8;--gold:#eac477;--green:#69dcb0;--red:#ff8595;--shadow:0 20px 60px #0003}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 70% -10%,#1a3155 0,transparent 36%),linear-gradient(145deg,#080e1b,#0b1426 58%,#080f1e);color:var(--text);font-family:'Noto Sans Arabic','Inter',system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;min-height:100vh}button,input,select,textarea{font:inherit}button{cursor:pointer}.app-shell{max-width:1440px;margin:auto;display:grid;grid-template-columns:254px minmax(0,1fr);min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;padding:25px 18px 18px;border-left:1px solid var(--line);background:linear-gradient(180deg,#101b30ee,#0b1425ed);display:flex;flex-direction:column;z-index:5}.brand{display:flex;align-items:center;gap:12px;color:var(--text);text-decoration:none;padding:3px 7px 24px;border-bottom:1px solid var(--line)}.brand-icon{width:45px;height:45px;display:grid;place-items:center;overflow:hidden;padding:0;border-radius:15px;background:#0a1020;border:1px solid #74aef377;box-shadow:0 0 28px #3e83d533;line-height:0}.brand-icon img{display:block;width:100%;height:100%;object-fit:cover}.brand b{font-size:21px;letter-spacing:.5px;display:block}.brand small{font-size:11px;color:var(--cyan);display:block;margin-top:-4px}.trial-mini{display:flex;align-items:center;gap:10px;padding:13px 12px;margin:17px 0 20px;border:1px solid #64d8ad35;background:#64d8ad0d;border-radius:14px}.trial-mini .dot{width:8px;height:8px;border-radius:50%;background:#aab9d1;box-shadow:none}.trial-mini b,.trial-mini small{display:block}.trial-mini b{font-size:12px}.trial-mini small{font-size:10px;color:var(--muted);margin-top:2px}.main-nav{display:grid;gap:6px}.nav-item{width:100%;text-align:right;border:1px solid transparent;background:transparent;color:#aab9d1;padding:12px 13px;border-radius:12px;font-size:12px;transition:.18s}.nav-item span{display:inline-grid;place-items:center;width:25px;height:25px;margin-left:8px;border-radius:8px;background:#ffffff09;color:#9ebee8;font-size:18px;vertical-align:middle}.nav-item:hover{background:#ffffff08;color:#fff}.nav-item.active{background:linear-gradient(90deg,#23436d88,#18315466);border-color:#68a9ec40;color:#fff;box-shadow:inset -3px 0 var(--cyan)}.sidebar-bottom{margin-top:auto;padding:16px 6px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:36px 1fr;gap:8px;align-items:center}.trust-seal{height:34px;width:34px;display:grid;place-items:center;border:1px solid #64d8ad70;border-radius:50%;color:var(--green)}.sidebar-bottom p{font-size:10px;line-height:1.6;color:var(--muted);margin:0}.sidebar-bottom p b{color:#dff7ee}.version{grid-column:1/3;color:#657a9b;font-size:9px;margin-top:10px}.main-area{min-width:0;padding:0 35px 25px}.topbar{height:77px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.crumb{font-size:11px;color:#bdcbe0}.crumb span{color:#627590;margin:0 7px}.top-actions{display:flex;align-items:center;gap:12px}.demo-badge,.status-chip,.private-chip,.pro-chip,.trust-chip{font-size:10px;border:1px solid var(--line);border-radius:30px;padding:7px 11px;color:#bfd0e9;background:#ffffff06}.demo-badge i{display:inline-block;width:6px;height:6px;background:var(--green);border-radius:50%;margin-left:6px}.avatar-btn{border:1px solid #679fdb55;background:#1c3150;color:#eff6ff;width:34px;height:34px;border-radius:11px}.mobile-brand{display:none}.view{display:none;animation:enter .28s ease}.view.active{display:block}@keyframes enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}.hero-card{margin:28px 0 33px;border-radius:25px;border:1px solid #83a9dc2c;background:radial-gradient(ellipse at 83% 50%,#234a724d,transparent 36%),linear-gradient(115deg,#13223a,#10182c 60%,#1a2036);min-height:320px;padding:40px 4.5%;display:flex;justify-content:space-between;align-items:center;overflow:hidden;position:relative;box-shadow:var(--shadow)}.hero-card:after{content:'';position:absolute;inset:auto -100px -180px auto;width:430px;height:430px;border:1px solid #7a9ce51a;border-radius:50%;box-shadow:0 0 0 30px #7a9ce508,0 0 0 70px #7a9ce506}.hero-copy{max-width:640px;position:relative;z-index:1}.eyebrow,.kicker{font-size:10px;letter-spacing:1.6px;color:var(--cyan);font-weight:700}.hero-copy h1{font-size:clamp(30px,4vw,48px);line-height:1.28;margin:13px 0 10px;letter-spacing:-1px}.hero-copy h1 em{font-style:normal;background:linear-gradient(90deg,#77d9e8,#99aaff,#eac477);color:transparent;background-clip:text}.hero-copy p,.page-head p{color:#a7b6ce;font-size:13px;line-height:1.9;max-width:560px}.hero-actions{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}.btn{border:1px solid transparent;border-radius:11px;padding:11px 17px;font-size:11px;font-weight:600;transition:.18s}.btn:hover{transform:translateY(-1px);filter:brightness(1.12)}.btn.primary{background:linear-gradient(100deg,#347fbd,#655bbb);color:#fff;box-shadow:0 7px 20px #3b75b640}.btn.secondary{background:#1b3150;border-color:#6ea4dc48;color:#deedff}.btn.ghost{background:#ffffff08;border-color:#ffffff1c;color:#d9e4f6}.btn.danger{background:#6e2d43;color:#ffe7eb;border-color:#ee829b55}.btn.full{width:100%;margin-top:12px}.hero-mark{width:270px;height:270px;display:flex;align-items:center;justify-content:center;position:relative;margin-left:4%;flex-shrink:0}.hero-logo{display:block;width:100%;height:100%;object-fit:cover;border-radius:20%;border:1px solid #75aef45c;box-shadow:0 16px 42px #0006,0 0 34px #2d8cef30}.section-title,.page-head,.panel-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.section-title{margin:0 0 15px}.section-title h2,.page-head h1{font-size:22px;margin:4px 0}.muted{color:var(--muted)}.small{font-size:10px}.service-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}.service-card{border:1px solid var(--line);border-radius:18px;padding:18px 16px;text-align:right;color:var(--text);background:linear-gradient(145deg,#14223a,#0f192b);min-height:155px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 12px 35px #0002;transition:.2s}.service-card:hover{border-color:#7aade65e;transform:translateY(-3px)}.service-icon{height:38px;width:38px;border-radius:12px;display:grid;place-items:center;font-size:23px;margin-bottom:13px}.service-icon.blue{background:#5da9ed1e;color:#7db9f3}.service-icon.cyan{background:#5de0d41b;color:var(--cyan)}.service-icon.violet{background:#ae96ff1c;color:var(--violet)}.service-icon.gold{background:#eac4771c;color:var(--gold)}.service-icon.green{background:#69dcb01c;color:var(--green)}.service-icon.small-icon{height:32px;width:32px;font-size:17px;margin:0}.service-card b{font-size:13px}.service-card small{font-size:10px;color:var(--muted);margin-top:5px;line-height:1.6}.service-card em{font-style:normal;font-size:9px;color:var(--cyan);margin-top:auto;padding-top:12px}.feature-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}.panel{border:1px solid var(--line);border-radius:19px;background:linear-gradient(145deg,#15243cdd,#101a2ddd);box-shadow:0 15px 45px #0002;padding:21px}.compact{display:flex;align-items:center;gap:12px;padding:14px}.panel-icon{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:#5da9ed1e;color:#8bc4f8;font-size:21px;flex-shrink:0}.compact b{font-size:11px}.compact p{font-size:9px;color:var(--muted);margin:4px 0 0;line-height:1.6}.notice{border-radius:13px;padding:12px 15px;font-size:10px;line-height:1.85;margin-top:17px}.notice.info{background:#5da9ed0d;border:1px solid #5da9ed32;color:#b6c9e4}.notice.warning{background:#eac4770d;border:1px solid #eac47738;color:#dfcca0}.notice b{color:#fff}.page-head{margin:35px 0 22px;align-items:flex-start}.page-head h1{font-size:28px}.page-head p{margin:7px 0 0}.status-chip{color:var(--cyan);border-color:#62ded846}.private-chip{color:var(--green);border-color:#69dcb04a}.pro-chip{color:#f0ce87;border-color:#eac47752}.trust-chip{color:var(--green);border-color:#69dcb04a}.search-panel{max-width:900px}.segmented{display:inline-flex;gap:5px;padding:5px;background:#0a1425;border:1px solid var(--line);border-radius:12px}.seg{border:0;border-radius:9px;padding:9px 17px;background:transparent;color:#9fb0ca;font-size:11px}.seg.active{background:#24436b;color:#fff;box-shadow:0 4px 15px #0002}.search-form{margin-top:20px}.search-form label,.stack-form label{display:flex;flex-direction:column;gap:8px;font-size:10px;color:#aebed5}.search-field{display:flex;gap:9px;margin-top:8px}.search-field input,.stack-form input,.stack-form select,.stack-form textarea,.inline-form input{width:100%;min-width:0;background:#091426;border:1px solid var(--line);border-radius:11px;padding:12px 14px;color:var(--text);outline:0;font-size:12px}.search-field input:focus,.stack-form input:focus,.stack-form select:focus,.stack-form textarea:focus,.inline-form input:focus{border-color:#6cb4ed}.search-form small{display:block;margin-top:8px;color:#7185a4;font-size:9px}.result-panel{margin-top:15px;min-height:180px}.empty-state{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:138px;color:#8fa4c5;text-align:center}.empty-state>span{font-size:28px;color:var(--cyan)}.empty-state b{margin:5px;color:#dce9fa}.empty-state p{font-size:10px;margin:3px}.result-card{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:center}.result-person{display:flex;gap:13px;align-items:center}.result-person .contact-avatar{margin:0}.result-person b{font-size:14px}.result-person small{display:block;color:var(--muted);font-size:10px;margin-top:4px}.result-explain{font-size:10px;color:var(--muted);grid-column:1/-1;border-top:1px solid var(--line);padding-top:12px;line-height:1.8}.contact-banner{display:flex;align-items:center;gap:14px;margin-bottom:13px;padding:14px 17px}.contact-avatar{width:48px;height:48px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(145deg,#2d527f,#182944);border:1px solid #7db8ec66;color:#e4f3ff;font-weight:700}.contact-name{flex:1}.contact-name b,.contact-name span,.contact-name small{display:block}.contact-name b{font-size:12px}.contact-name span{font-size:11px;direction:ltr;text-align:right;color:#bdcce4;margin-top:3px}.contact-name small{font-size:9px;color:#7388a8;margin-top:3px}.label{font-size:9px;border-radius:30px;padding:6px 9px}.demo-label{background:#eac47715;color:var(--gold);border:1px solid #eac47735}.metric-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric-card{border:1px solid var(--line);border-radius:16px;background:#111e33;padding:15px}.metric-card small,.metric-card span{display:block;color:var(--muted);font-size:9px}.metric-card b{display:block;font-size:25px;margin:6px 0;color:#eef5ff;font-variant-numeric:tabular-nums}.metric-card span{font-size:8px}.two-col{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.panel-head{margin-bottom:14px}.panel-head h2{font-size:16px;margin:4px 0}.gold-label{color:var(--gold);border:1px solid #eac4773c;background:#eac4770d}.pattern-score{display:flex;align-items:center;gap:15px;margin:15px 0}.score-circle{width:92px;height:92px;border-radius:50%;flex-shrink:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:conic-gradient(var(--gold) 0 76%,#293953 76%);border:7px solid #192c46;box-shadow:inset 0 0 0 7px #111d31}.score-circle b{font-size:25px}.score-circle small{font-size:8px;color:var(--muted)}.pattern-score>div:last-child>b{font-size:13px;color:#f2d392}.pattern-score p{font-size:10px;line-height:1.7;color:var(--muted);margin:5px 0}.evidence-list{display:grid;gap:7px;color:#afc2dc;font-size:9px}.notice.small-notice{font-size:9px;margin-top:12px}.tag-cloud{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}.tag{border:1px solid #7c9cc12c;background:#0c182b;color:#b9cbe2;padding:8px 11px;border-radius:30px;font-size:10px}.tag.selected{background:#24446d;border-color:#74b4ed;color:white}.inline-form{display:flex;gap:8px}.inline-form input{flex:1}.selected-tags{font-size:9px;color:var(--muted);margin-top:11px}.forms-row{margin-bottom:18px}.stack-form{display:grid;gap:12px}.stack-form label input,.stack-form label select,.stack-form label textarea{margin-top:0}.stack-form select{appearance:none}.stack-form textarea{resize:vertical}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.form-grid label{min-width:0}.feedback{margin-top:13px;border:1px solid #69dcb052;background:#69dcb010;color:#bff3df;border-radius:12px;padding:11px;font-size:10px;line-height:1.7}.steps{list-style:none;padding:0;counter-reset:step;display:grid;gap:15px}.steps li{counter-increment:step;display:grid;grid-template-columns:32px 1fr;gap:2px 10px;align-items:center}.steps li:before{content:counter(step);grid-row:span 2;height:29px;width:29px;display:grid;place-items:center;border-radius:50%;background:#24466c;color:#aadaff;font-size:11px}.steps b{font-size:11px}.steps span{font-size:9px;color:var(--muted)}.steps+.notice{margin-top:20px}.pro-hero{display:flex;gap:23px;align-items:center;padding:26px;background:radial-gradient(ellipse at 83% 30%,#896d3440,transparent 42%),linear-gradient(115deg,#1b2b45,#172139)}.pro-gem{height:92px;width:92px;border-radius:25px;display:grid;place-items:center;border:1px solid #eac4776e;background:#eac47716;color:var(--gold);font-size:48px;box-shadow:0 0 35px #eac4771c;flex-shrink:0}.pro-hero h2{font-size:23px;margin:5px 0}.pro-hero p{font-size:11px;line-height:1.8;color:#b2c1d7;max-width:690px}.block{display:block;margin-top:8px}.check-list{list-style:none;padding:0;display:grid;gap:12px}.check-list li{font-size:11px;color:#d2def0}.check-list li:before{content:'✓';color:var(--green);margin-left:9px}.price-placeholder{padding:17px;border:1px solid #eac4773f;border-radius:13px;background:#eac4770d;display:grid;gap:5px}.price-placeholder b{font-size:13px;color:#f1d49a}.price-placeholder span{font-size:9px;color:var(--muted);line-height:1.7}.toggle-line{display:flex;align-items:center;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);margin-top:12px}.toggle-line b,.toggle-line small{display:block}.toggle-line b{font-size:11px}.toggle-line small{font-size:9px;color:var(--muted);margin-top:4px}.toggle-line input{width:38px;height:20px;accent-color:#66b9f3}.tiny{font-size:9px;line-height:1.7}.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.trust-grid .panel{padding:17px}.trust-icon{height:37px;width:37px;display:grid;place-items:center;border-radius:13px;background:#65d8ad14;color:var(--green);font-size:20px}.trust-grid h3{font-size:12px;margin:13px 0 5px}.trust-grid p{font-size:9px;line-height:1.75;color:var(--muted);margin:0}.privacy-panel{margin-top:14px}.privacy-panel p{font-size:10px;color:#afbed4;line-height:1.9}footer{display:flex;justify-content:space-between;gap:10px;color:#7285a4;font-size:9px;padding:28px 4px 20px;border-top:1px solid var(--line);margin-top:25px}footer b{color:#d6e4f6}
+@media(max-width:1100px){.app-shell{grid-template-columns:220px minmax(0,1fr)}.main-area{padding:0 22px 22px}.service-grid{grid-template-columns:repeat(2,1fr)}.trust-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.app-shell{display:block}.sidebar{position:sticky;top:0;height:auto;padding:9px 12px;border-left:0;border-bottom:1px solid var(--line);display:block;backdrop-filter:blur(15px)}.brand{display:none}.trial-mini{display:none}.main-nav{display:flex;overflow:auto;gap:5px;scrollbar-width:none}.main-nav::-webkit-scrollbar{display:none}.nav-item{white-space:nowrap;width:auto;padding:8px 10px;font-size:10px}.nav-item span{width:20px;height:20px;margin-left:4px;font-size:14px}.sidebar-bottom{display:none}.main-area{padding:0 13px 18px}.topbar{height:58px}.mobile-brand{display:flex;align-items:center;gap:7px;font-size:11px}.mobile-brand .brand-icon{width:31px;height:31px;border-radius:10px;font-size:18px}.crumb{display:none}.demo-badge{font-size:8px}.hero-card{margin:17px 0 23px;padding:25px 20px;min-height:0}.hero-mark{display:none}.hero-copy h1{font-size:31px}.hero-copy p{font-size:11px}.service-grid{gap:9px}.service-card{min-height:140px;padding:14px}.feature-row{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}.metric-grid{grid-template-columns:repeat(2,1fr)}.page-head{margin:23px 0 15px}.page-head h1{font-size:23px}.page-head p{font-size:10px}.page-head .status-chip,.page-head .private-chip,.page-head .trust-chip{display:none}.panel{padding:16px}.pro-hero{align-items:flex-start;padding:18px}.pro-gem{height:65px;width:65px;font-size:34px;border-radius:19px}.pro-hero h2{font-size:18px}.pro-hero p{font-size:10px}.trust-grid{gap:9px}.trust-grid .panel{padding:13px}.result-card{grid-template-columns:1fr}.search-field{flex-direction:column}.search-field .btn{width:100%}.contact-banner{padding:11px}.contact-name b{font-size:10px}footer{flex-direction:column;align-items:center;text-align:center;gap:8px}}
+@media(max-width:420px){.nav-item{padding:8px;font-size:9px}.nav-item span{display:none}.metric-card{padding:12px}.metric-card b{font-size:21px}.pattern-score{align-items:flex-start}.form-grid{grid-template-columns:1fr}.seg{padding:8px 11px}.pro-hero{gap:13px}.pro-gem{height:54px;width:54px;font-size:28px}.hero-copy h1{font-size:28px}}
+
+/* Discovery-led UX: curiosity through clarity, not manufactured urgency. */
+.discovery-section{margin:20px 0 18px;padding:22px;border:1px solid #79a6d52b;border-radius:20px;background:linear-gradient(135deg,#15243bd9,#101a2cdd);box-shadow:0 14px 36px #0002}
+.discovery-heading{margin-bottom:17px}.discovery-heading h2{font-size:20px;margin:6px 0}.discovery-heading p{font-size:11px;line-height:1.8;color:var(--muted);margin:0}
+.discovery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.discovery-card{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-height:190px;padding:17px;border:1px solid #83a9dc2b;border-radius:16px;background:linear-gradient(145deg,#192b46,#111d31);color:var(--text);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.discovery-card:hover{transform:translateY(-3px);border-color:#75b9ef8a;box-shadow:0 12px 28px #0003}
+.discovery-number{position:absolute;top:13px;left:15px;font-size:10px;letter-spacing:1px;color:#7d9bbb;font-weight:700}
+.discovery-icon{width:38px;height:38px;display:grid;place-items:center;border:1px solid #6eb9ec45;border-radius:12px;background:#66b6ee15;color:#8edaff;font-size:20px}
+.discovery-card>div>b{font-size:10px;color:var(--cyan)}.discovery-card h3{margin:4px 0;font-size:14px}.discovery-card p{margin:0;font-size:10px;line-height:1.8;color:#aabbd3}
+.discovery-card>small{margin-top:auto;padding-top:8px;font-size:9px;color:#b9cbe2;border-top:1px solid var(--line);width:100%}
+.discovery-details{margin-top:13px;border:1px solid var(--line);border-radius:13px;background:#09142680;color:#dbe8f9;overflow:hidden}
+.discovery-details summary{cursor:pointer;list-style:none;position:relative;padding:13px 15px;font-size:11px;font-weight:650}
+.discovery-details summary::-webkit-details-marker{display:none}
+.discovery-details summary:after{content:'+';position:absolute;left:15px;top:10px;font-size:17px;color:var(--cyan)}
+.discovery-details[open] summary:after{content:'−'}
+.discovery-details>div{padding:0 15px 13px;border-top:1px solid var(--line)}
+.discovery-details p{font-size:10px;line-height:1.9;color:var(--muted);margin:11px 0 0}
+.discovery-details summary:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
+@media(max-width:1100px){.discovery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.discovery-card:last-child{grid-column:1/-1}}
+@media(max-width:760px){.discovery-section{padding:16px;margin:15px 0}.discovery-heading h2{font-size:18px}.discovery-grid{grid-template-columns:1fr}.discovery-card,.discovery-card:last-child{grid-column:auto;min-height:0}.discovery-card p{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.discovery-card{transition:none}.discovery-card:hover{transform:none}}
+
+
+.lookup-examples{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:13px;color:var(--muted);font-size:10px}
+.lookup-examples button{border:1px solid #6ea4dc35;background:#14243a;color:#bcd4ef;border-radius:9px;padding:7px 10px;font-size:10px}
+.lookup-examples button:hover,.lookup-examples button:focus-visible{border-color:var(--cyan);color:#fff;outline:2px solid #62ded855;outline-offset:2px}
+.lookup-results-heading,.lookup-result-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lookup-results-heading{margin-bottom:14px}
+.lookup-results-heading h2{font-size:16px;margin:5px 0 0}
+.lookup-result-list{display:grid;gap:10px}
+.lookup-result-item{border:1px solid var(--line);background:#0d192b;border-radius:13px;padding:14px}
+.lookup-result-heading b{font-size:13px}
+.lookup-result-meta{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:12px;color:var(--muted);font-size:10px}
+.lookup-result-meta strong{color:#d9e9fb;font-variant-numeric:tabular-nums}
+.lookup-note{margin-top:13px}
+.lookup-state{min-height:150px}
+
+
+.contribution-panel{margin-top:15px}
+.contribution-panel h2{font-size:17px;margin:4px 0}
+.contribution-intro{color:#a7b6ce;font-size:11px;line-height:1.9;margin:7px 0 15px}
+.contribution-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.contribution-steps article{background:#0d192b;border:1px solid var(--line);border-radius:13px;padding:13px}
+.contribution-steps article>span{display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:#62ded81a;color:var(--cyan);font-size:10px;margin-bottom:9px}
+.contribution-steps b{font-size:11px}
+.contribution-steps p{font-size:10px;line-height:1.8;color:var(--muted);margin:6px 0 0}
+.contribution-demo{margin-top:15px;border-top:1px solid var(--line);padding-top:13px}
+.contribution-demo summary{cursor:pointer;color:#c9dcf5;font-size:11px;font-weight:700}
+.contribution-demo summary:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:4px}
+.contribution-demo-body{display:grid;gap:10px;margin-top:13px}
+.contribution-demo-body>p{margin:0;line-height:1.7}
+.contribution-demo-body>label:not(.contribution-check){font-size:10px;color:#b6c9e4}
+.contribution-select{width:100%;max-width:450px;background:#091426;color:var(--text);border:1px solid var(--line);border-radius:10px;padding:11px;font:inherit;font-size:11px}
+.contribution-check{display:flex;gap:9px;align-items:flex-start;font-size:10px;color:#c1cde0;line-height:1.8}
+.contribution-check input{margin-top:4px;accent-color:var(--cyan)}
+.contribution-preview-result{border:1px solid #69dcb044;background:#0d1c2c;border-radius:12px;padding:13px;display:grid;gap:9px}
+.contribution-preview-result[hidden]{display:none}
+.contribution-preview-result h3{font-size:12px;margin:0}
+.contribution-preview-row{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:7px 0;font-size:10px}
+.contribution-preview-row span{color:var(--muted)}
+.contribution-preview-row strong{text-align:left;color:#e6f0ff;font-weight:600}
+.contribution-preview-message,.contribution-preview-status{font-size:10px;line-height:1.8;margin:0;padding:9px;border-radius:9px}
+.contribution-preview-message.success{background:#69dcb00d;border:1px solid #69dcb033;color:#b8ead7}
+.contribution-preview-message.warning{background:#eac4770c;border:1px solid #eac47735;color:#e8d6ad}
+.contribution-preview-status{color:#9fb0ca}
+@media(max-width:720px){.contribution-steps{grid-template-columns:1fr}.contribution-steps article{display:grid;grid-template-columns:30px 1fr;column-gap:9px}.contribution-steps article>span{grid-row:1/3;margin:0}.contribution-steps p{margin-top:2px}.contribution-preview-row{align-items:flex-start;flex-direction:column;gap:4px}}
+
+
+.moderation-preview-panel,.privacy-rights-panel{margin-top:15px}
+.moderation-preview-panel h2,.privacy-rights-panel h2{font-size:16px;margin:4px 0}
+.moderation-preview-panel>label{display:block;font-size:10px;color:#b6c9e4;margin:11px 0 7px}
+.moderation-preview-panel>.btn,.privacy-rights-panel>.btn{margin-top:11px}
+.moderation-preview-result,.privacy-request-preview-result{margin-top:13px;border:1px solid #69dcb044;background:#0d1c2c;border-radius:12px;padding:13px;display:grid;gap:8px}
+.moderation-preview-result[hidden],.privacy-request-preview-result[hidden]{display:none}
+.moderation-preview-result h3,.privacy-request-preview-result h3{font-size:12px;margin:0}
+.moderation-preview-result p,.privacy-request-preview-result p{font-size:10px;line-height:1.8;margin:0;color:#c1cde0}
+.moderation-preview-result ol,.privacy-request-preview-result ol{margin:0;padding-right:20px;color:#b9c9df;font-size:10px;line-height:2}
+.moderation-preview-warning,.privacy-preview-warning{padding:9px;border-radius:9px;background:#eac4770c;border:1px solid #eac47735;color:#e8d6ad!important}
+.moderation-preview-status,.privacy-preview-status{color:#91a7c5!important}
+.privacy-preview-title{font-weight:700;color:#dceaff!important}
+.privacy-preview-safety{padding:9px;background:#69dcb00c;border:1px solid #69dcb033;border-radius:9px;color:#b8ead7!important}
+.privacy-rights-panel .form-grid{margin-top:12px}
+@media(max-width:720px){.privacy-rights-panel .form-grid{grid-template-columns:1fr}}
+
+
+.moderation-queue{display:grid;gap:9px;margin-top:13px}
+.moderation-queue-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.moderation-ticket{display:grid;gap:7px;padding:12px;border:1px solid var(--line);border-radius:12px;background:#0c192b}
+.moderation-ticket-top{display:flex;align-items:center;justify-content:space-between;gap:9px}
+.moderation-ticket-top b{font-size:11px;overflow-wrap:anywhere}
+.moderation-ticket-status{font-size:9px;border-radius:20px;padding:4px 8px;border:1px solid var(--line);white-space:nowrap}
+.status-pending{color:var(--gold)}.status-in_review{color:var(--cyan)}.status-needs_info{color:var(--violet)}.status-closed{color:var(--muted)}
+.moderation-ticket p{font-size:10px;line-height:1.7;margin:0;color:#c3d0e4;overflow-wrap:anywhere}
+.moderation-ticket small{font-size:9px;color:var(--muted)}
+.moderation-ticket-actions{display:flex;flex-wrap:wrap;gap:7px}
+.moderation-ticket-actions .btn{font-size:10px;padding:7px 10px}
+
+
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+.skip-link{position:fixed;top:8px;right:8px;z-index:1000;transform:translateY(-160%);padding:10px 14px;border-radius:10px;background:#fff;color:#101827;font-weight:700}
+.skip-link:focus{transform:translateY(0)}
+.mobile-brand{color:var(--text);text-decoration:none}
+.app-feedback{margin:12px 0;padding:11px 14px;border-radius:12px;border:1px solid #62ded846;background:#62ded80d;color:#d7f7f2;font-size:11px;line-height:1.8}
+.app-feedback.warning{border-color:#eac47765;background:#eac47712;color:#ffe7c0}
+#accountDialog{max-width:min(92vw,430px);border:1px solid #6ea4dc70;border-radius:18px;background:#111c30;color:var(--text);padding:24px;box-shadow:0 24px 80px #0009}
+#accountDialog::backdrop{background:#020713b8;backdrop-filter:blur(4px)}
+#accountDialog h2{font-size:18px;margin:0 0 10px}
+#accountDialog p{font-size:12px;line-height:1.9;color:#bdcbe0}
+#accountDialog .dialog-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.lookup-examples[hidden]{display:none}
+
+/* Local-only conversation analyzer */
+.conversation-analyzer{margin-top:16px}
+.conversation-analyzer .conversation-textarea{width:100%;min-width:0;min-height:170px;resize:vertical;background:#091426;border:1px solid var(--line);border-radius:12px;padding:13px;color:var(--text);font:inherit;font-size:12px;line-height:1.9;direction:auto;unicode-bidi:plaintext}
+.conversation-analyzer .conversation-textarea:focus,.conversation-analyzer .conversation-file:focus-visible,.conversation-analyzer select:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.conversation-analyzer .conversation-file{width:100%;padding:10px;border:1px dashed #6fa7d54d;border-radius:11px;background:#091426;color:#b9cbe2;font-size:11px}
+.conversation-demo-controls{align-items:end}
+.conversation-demo-actions{display:flex;align-items:end}
+.conversation-actions{display:flex;gap:9px;flex-wrap:wrap}
+.conversation-results{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.conversation-results-title{font-size:16px;margin:0 0 7px}
+.conversation-summary{margin:12px 0}
+.conversation-metric b{font-size:19px}
+.conversation-result-section{margin-top:16px;padding-top:13px;border-top:1px solid var(--line)}
+.conversation-result-section h3,.conversation-indicator h3{font-size:12px;margin:0 0 8px;color:#dceaff}
+.conversation-result-list,.conversation-evidence-list{padding:0 20px 0 0;margin:7px 0;color:#b9cbe2;font-size:10px;line-height:1.9}
+.conversation-result-list li,.conversation-evidence-list li{margin:3px 0;overflow-wrap:anywhere}
+.conversation-indicator{padding:11px 0;border-top:1px solid #ffffff0c}
+.conversation-indicator blockquote{margin:7px 0 2px;padding:8px 11px;border-right:2px solid var(--cyan);background:#ffffff08;border-radius:7px;color:#e4efff;font-size:10px;line-height:1.8;overflow-wrap:anywhere;white-space:pre-wrap}
+.conversation-evidence-list{list-style:none;padding:0;margin:8px 0}
+.conversation-evidence-list li{margin:8px 0}
+.conversation-analyzer [data-kind="warning"],.conversation-analyzer [data-kind="error"]{border-color:#eac47755}
+.conversation-analyzer [data-kind="success"]{border-color:#69dcb052}
+@media(max-width:760px){.conversation-analyzer .conversation-demo-controls{grid-template-columns:1fr}.conversation-actions>*{flex:1}.conversation-analyzer .conversation-textarea{min-height:190px}}
+
+
+.lookup-demo-badges{display:grid;gap:8px;margin-top:12px;padding:11px;border:1px dashed #8e9fc044;border-radius:12px;background:#0a1425}
+.lookup-demo-badges>strong{font-size:10px;color:#f0ce87}
+.lookup-demo-badge{display:grid;gap:3px;padding:8px;border-radius:9px;background:#ffffff06;border:1px solid #ffffff12}
+.lookup-demo-badge b{font-size:10px;color:#dce9fa}
+.lookup-demo-badge span{font-size:9px;line-height:1.6;color:#aebed5}
+.lookup-demo-badge small{font-size:8px;line-height:1.6;color:#e4c27e}
+
+/* WhatsApp click-to-chat — direct link only, with session-memory recents. */
+.whatsapp-direct-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:14px;align-items:start}
+.whatsapp-direct-panel h2{font-size:17px;margin:4px 0}
+.whatsapp-number-row{display:grid;grid-template-columns:minmax(128px,.42fr) minmax(0,1fr);gap:10px;margin-top:16px}
+.whatsapp-number-row label{display:flex;flex-direction:column;gap:8px;font-size:10px;color:#aebed5}
+.whatsapp-number-row input,.whatsapp-number-row select{width:100%;min-width:0;min-height:48px;background:#091426;border:1px solid var(--line);border-radius:11px;padding:12px;color:var(--text);outline:0;font-size:13px}
+.whatsapp-number-row input{direction:ltr;text-align:left}
+.whatsapp-number-row input:focus,.whatsapp-number-row select:focus{border-color:var(--green)}
+.whatsapp-open-button{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin-top:16px;background:linear-gradient(100deg,#16874c,#2aa765);color:white;font-size:13px;min-height:52px}
+.whatsapp-open-button:hover{filter:brightness(1.08)}
+.whatsapp-status{margin-top:14px}
+.whatsapp-fallback-link{display:inline-block;margin:5px 4px;color:#9ce9bb;text-decoration:underline;text-underline-offset:3px;font-weight:700}
+.whatsapp-recent-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.whatsapp-recent-head h2{margin:0;font-size:18px}
+.whatsapp-recent-head .btn{padding:8px 11px;font-size:10px}
+.whatsapp-recent-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}
+.whatsapp-recent-row:last-child{border-bottom:0}
+.whatsapp-recent-details{display:grid;gap:5px;min-width:0}
+.whatsapp-recent-number{color:#d9e8ff;font-size:14px;overflow-wrap:anywhere}
+.whatsapp-recent-details small{color:var(--muted);font-size:9px}
+.whatsapp-recent-actions{display:flex;gap:6px;flex-shrink:0}
+.whatsapp-recent-actions .btn{font-size:9px;padding:7px 9px}
+.whatsapp-empty{min-height:170px}
+.whatsapp-privacy-note{line-height:1.9}
+@media(max-width:900px){.whatsapp-direct-grid{grid-template-columns:1fr}}
+@media(max-width:520px){.whatsapp-number-row{grid-template-columns:1fr}.whatsapp-recent-row{align-items:flex-start;flex-direction:column}.whatsapp-recent-actions{width:100%}.whatsapp-recent-actions .btn{flex:1}}
+
+
+/* مسمّينك Visual Direction — Aurora / precision / generous space */
+:root{
+  --bg:#080d19;--panel:#101b2e;--panel2:#14233a;--line:rgba(151,184,225,.16);
+  --text:#f5f7ff;--muted:#a3b1c8;--blue:#70baff;--cyan:#70e8e0;--violet:#b49aff;
+  --gold:#f0ce88;--shadow:0 24px 70px rgba(0,5,18,.42);
+}
+html{scroll-padding-top:88px}
+body{
+  background:
+    radial-gradient(ellipse at 78% 7%,rgba(54,112,169,.22),transparent 27%),
+    radial-gradient(ellipse at 8% 48%,rgba(105,80,183,.11),transparent 30%),
+    linear-gradient(145deg,#070c17 0%,#0a1426 52%,#080d19 100%);
+  background-attachment:fixed;
+}
+.app-shell{max-width:1540px}
+.sidebar{
+  background:linear-gradient(180deg,rgba(15,27,47,.94),rgba(8,17,32,.96));
+  border-left-color:rgba(129,176,226,.2);
+  box-shadow:18px 0 60px rgba(0,0,0,.12);
+  backdrop-filter:blur(22px);
+}
+.brand{padding-bottom:27px}
+.brand-icon{border-radius:17px;box-shadow:0 0 0 5px rgba(101,180,238,.045),0 0 34px rgba(69,159,231,.22)}
+.nav-item{border-radius:14px;padding-block:12px}
+.nav-item.active{
+  background:linear-gradient(100deg,rgba(58,116,177,.25),rgba(90,84,161,.14));
+  border-color:rgba(116,191,240,.22);
+  box-shadow:inset -3px 0 #74e3df,0 8px 24px rgba(0,0,0,.12);
+}
+.main-area{padding-inline:clamp(18px,3vw,46px)}
+.topbar{
+  position:sticky;top:0;z-index:4;
+  margin-inline:calc(clamp(18px,3vw,46px) * -1);
+  padding-inline:clamp(18px,3vw,46px);
+  background:rgba(8,15,28,.68);
+  border-bottom:1px solid rgba(145,181,223,.13);
+  backdrop-filter:blur(20px);
+}
+.hero-card{
+  isolation:isolate;min-height:370px;
+  margin:30px 0 38px;padding:clamp(28px,4vw,56px);
+  border-radius:32px;border-color:rgba(124,187,236,.24);
+  background:
+    radial-gradient(ellipse at 76% 48%,rgba(48,115,178,.34),transparent 31%),
+    radial-gradient(ellipse at 12% 100%,rgba(119,91,195,.18),transparent 36%),
+    linear-gradient(116deg,#14243d 0%,#111a30 55%,#171b37 100%);
+  box-shadow:0 30px 85px rgba(0,4,17,.44),inset 0 1px rgba(255,255,255,.055);
+}
+.hero-card:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.3;
+  background-image:linear-gradient(rgba(151,193,233,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(151,193,233,.07) 1px,transparent 1px);
+  background-size:42px 42px;
+  mask-image:linear-gradient(110deg,transparent 12%,#000 88%);
+}
+.hero-card:after{
+  width:520px;height:520px;inset:auto -135px -250px auto;
+  border-color:rgba(120,177,236,.16);
+  box-shadow:0 0 0 34px rgba(122,156,229,.035),0 0 0 80px rgba(122,156,229,.025),0 0 95px rgba(78,153,221,.1);
+}
+.hero-copy{max-width:690px}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:9px;
+  padding:8px 12px;border:1px solid rgba(112,232,224,.25);
+  border-radius:999px;background:rgba(72,199,195,.08);
+  letter-spacing:.2px;color:#9af4eb;
+}
+.hero-pulse{width:7px;height:7px;border-radius:50%;background:#70e8e0;box-shadow:0 0 0 5px rgba(112,232,224,.12),0 0 18px #70e8e0}
+.hero-copy h1{
+  font-size:clamp(36px,4.8vw,59px);line-height:1.22;
+  font-weight:850;letter-spacing:-1.8px;margin:20px 0 14px;
+}
+.hero-copy h1 em{
+  background:linear-gradient(95deg,#8ce9ed 0%,#a9adff 53%,#f0ce88 100%);
+  -webkit-background-clip:text;background-clip:text;
+  filter:drop-shadow(0 8px 24px rgba(117,164,232,.12));
+}
+.hero-copy p{max-width:590px;font-size:14px;line-height:2;color:#b7c6dc}
+.hero-actions{gap:12px;margin-top:26px}
+.btn{border-radius:13px;padding:13px 19px;font-size:12px}
+.btn.primary{
+  background:linear-gradient(110deg,#3d91c9 0%,#5d74d5 58%,#7864c4 100%);
+  box-shadow:0 10px 28px rgba(62,128,206,.28),inset 0 1px rgba(255,255,255,.2);
+}
+.btn.ghost{background:rgba(255,255,255,.035);border-color:rgba(191,213,244,.2);backdrop-filter:blur(8px)}
+.hero-mark{width:clamp(205px,22vw,285px);height:clamp(205px,22vw,285px);margin-left:1%;isolation:isolate}
+.hero-mark:before,.hero-mark:after{
+  content:"";position:absolute;inset:4%;border:1px solid rgba(127,192,244,.35);
+  border-radius:31%;transform:rotate(22deg);z-index:-1;
+  box-shadow:0 0 42px rgba(65,161,229,.12),inset 0 0 36px rgba(83,155,220,.08);
+}
+.hero-mark:after{inset:-8%;border-color:rgba(172,154,255,.2);border-radius:38%;transform:rotate(-18deg)}
+.hero-logo{
+  position:relative;z-index:1;width:84%;height:84%;border-radius:25%;
+  border:1px solid rgba(141,201,247,.52);
+  box-shadow:0 24px 65px rgba(0,0,0,.44),0 0 65px rgba(75,152,224,.24),0 0 0 8px rgba(255,255,255,.018);
+}
+.section-title{margin-bottom:19px}
+.section-title h2{font-size:25px;letter-spacing:-.5px}
+.service-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.service-card{
+  position:relative;isolation:isolate;overflow:hidden;
+  min-height:174px;padding:21px;border-radius:21px;
+  border-color:rgba(139,174,216,.16);
+  background:linear-gradient(145deg,rgba(22,37,62,.94),rgba(12,23,41,.96));
+  box-shadow:0 15px 38px rgba(0,0,0,.19),inset 0 1px rgba(255,255,255,.035);
+}
+.service-card:before{
+  content:"";position:absolute;inset:auto -40px -65px auto;width:150px;height:150px;
+  border-radius:50%;background:radial-gradient(circle,rgba(96,172,226,.15),transparent 70%);
+  z-index:-1;transition:transform .3s ease,opacity .3s ease;opacity:.7;
+}
+.service-card:hover{
+  border-color:rgba(116,203,237,.42);transform:translateY(-5px);
+  box-shadow:0 22px 48px rgba(0,0,0,.28),0 0 0 1px rgba(111,188,231,.07);
+}
+.service-card:hover:before{transform:scale(1.45);opacity:1}
+.service-icon{border-radius:14px;border:1px solid rgba(255,255,255,.055);box-shadow:inset 0 1px rgba(255,255,255,.06)}
+.service-card b{font-size:14px}
+.service-card small{font-size:11px;line-height:1.8}
+.service-card em{font-size:10px}
+.panel{
+  border-color:rgba(141,177,220,.16);
+  background:linear-gradient(145deg,rgba(22,37,62,.88),rgba(13,24,42,.92));
+  box-shadow:0 18px 46px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.035);
+}
+.notice{border-radius:15px}
+.page-head h1{letter-spacing:-.7px}
+:where(button,a,input,select,textarea,summary):focus-visible{
+  outline:2px solid #70e8e0;outline-offset:3px;
+}
+.btn:focus-visible,.nav-item:focus-visible,.service-card:focus-visible{outline-offset:4px}
+@media(max-width:1100px){
+  .service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+  .main-area{padding-inline:13px}
+  .topbar{margin-inline:-13px;padding-inline:13px}
+  .hero-card{margin:16px 0 25px;padding:27px 21px;border-radius:24px}
+  .hero-card:after{width:340px;height:340px;inset:auto -130px -190px auto}
+  .hero-copy h1{font-size:clamp(31px,8.4vw,40px);letter-spacing:-1px;line-height:1.28}
+  .hero-copy p{font-size:11px;line-height:1.9}
+  .hero-mark{display:flex;width:100px;height:100px;position:absolute;left:17px;top:17px;opacity:.34}
+  .hero-mark:before,.hero-mark:after{inset:-8%}
+  .hero-logo{width:76%;height:76%}
+  .hero-actions{position:relative;z-index:2;gap:9px}
+  .btn{padding:11px 14px}
+  .section-title h2{font-size:20px}
+  .service-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .service-card{min-height:153px;padding:14px;border-radius:17px}
+  .service-card b{font-size:12px}
+  .service-card small{font-size:10px}
+  .topbar{height:58px}
+}
+@media(max-width:420px){
+  .hero-card{padding:24px 17px}
+  .hero-copy h1{font-size:29px}
+  .hero-mark{width:76px;height:76px;left:13px;top:13px}
+  .service-grid{gap:8px}
+  .service-card{padding:12px;min-height:148px}
+  .service-icon{width:34px;height:34px;font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
+
+
+/* Unified component finish — the same visual language across every screen */
+.page-head{
+  padding-bottom:19px;margin:38px 0 24px;
+  border-bottom:1px solid rgba(145,181,223,.12);
+}
+.page-head .kicker{display:inline-flex;align-items:center;padding:6px 10px;border-radius:999px;background:rgba(105,190,220,.075);border:1px solid rgba(105,190,220,.16);letter-spacing:1px}
+.page-head h1{font-size:clamp(25px,3vw,34px);font-weight:800}
+.page-head p{max-width:680px;font-size:12px;line-height:1.95}
+.status-chip,.private-chip,.pro-chip,.trust-chip{padding:8px 13px;background:rgba(255,255,255,.035);backdrop-filter:blur(8px)}
+.panel-head h2{font-size:17px;letter-spacing:-.3px}
+.search-panel{
+  max-width:980px;padding:clamp(18px,3vw,30px);
+  border-radius:24px;
+  background:radial-gradient(ellipse at 100% 0,rgba(87,145,211,.12),transparent 42%),linear-gradient(145deg,rgba(22,38,64,.94),rgba(12,23,41,.96));
+}
+.segmented{
+  padding:5px;border-radius:15px;
+  background:rgba(5,14,27,.68);border-color:rgba(149,185,228,.16);
+}
+.seg{padding:10px 19px;border-radius:11px;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
+.seg.active{
+  background:linear-gradient(110deg,rgba(54,126,185,.82),rgba(91,93,174,.82));
+  box-shadow:0 6px 19px rgba(47,110,181,.2),inset 0 1px rgba(255,255,255,.14);
+}
+.search-field input,.stack-form input,.stack-form select,.stack-form textarea,.inline-form input{
+  border-radius:13px;border-color:rgba(139,177,222,.19);
+  background:linear-gradient(145deg,rgba(6,16,31,.88),rgba(10,24,43,.94));
+  padding:13px 15px;min-height:46px;
+  transition:border-color .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.search-field input:focus,.stack-form input:focus,.stack-form select:focus,.stack-form textarea:focus,.inline-form input:focus{
+  border-color:rgba(112,232,224,.7);
+  box-shadow:0 0 0 4px rgba(112,232,224,.09);
+}
+.search-field input::placeholder,.stack-form input::placeholder,.stack-form textarea::placeholder{color:#7185a3}
+.search-form small{font-size:10px;line-height:1.8;color:#8fa3c0}
+.lookup-examples button{
+  border-radius:999px;padding:8px 12px;
+  background:rgba(21,39,65,.84);border-color:rgba(119,173,220,.22);
+  transition:border-color .18s ease,background .18s ease,transform .18s ease;
+}
+.lookup-examples button:hover{transform:translateY(-2px);background:rgba(39,67,104,.85)}
+.lookup-result-item{
+  border-radius:16px;padding:16px;
+  background:linear-gradient(145deg,rgba(17,33,57,.94),rgba(10,21,38,.96));
+  border-color:rgba(139,177,222,.17);
+}
+.metric-card{
+  position:relative;overflow:hidden;border-radius:19px;padding:18px;
+  border-color:rgba(141,180,225,.17);
+  background:linear-gradient(145deg,rgba(23,41,68,.94),rgba(13,25,44,.96));
+  box-shadow:0 12px 30px rgba(0,0,0,.17),inset 0 1px rgba(255,255,255,.04);
+}
+.metric-card:after{
+  content:"";position:absolute;left:-35px;top:-48px;width:115px;height:115px;
+  border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(105,190,231,.12),transparent 70%);
+}
+.metric-card b{font-size:clamp(23px,2.5vw,29px);font-weight:800;letter-spacing:-.5px}
+.metric-card small{font-size:10px}
+.metric-card span{font-size:9px}
+.two-col{gap:17px}
+.contact-banner{border-radius:18px;border:1px solid rgba(139,177,222,.15);background:linear-gradient(110deg,rgba(25,46,76,.78),rgba(13,26,45,.82))}
+.contact-avatar{border-radius:17px;box-shadow:0 8px 22px rgba(0,0,0,.2)}
+.result-panel{border-radius:20px}
+.feedback{border-radius:14px;box-shadow:inset 0 1px rgba(255,255,255,.025)}
+.tag{transition:background .18s ease,border-color .18s ease,transform .18s ease}
+.tag:hover{transform:translateY(-1px);border-color:rgba(112,232,224,.4)}
+.pro-hero{border-radius:23px;border:1px solid rgba(228,192,118,.2);box-shadow:0 18px 48px rgba(0,0,0,.2)}
+.pro-gem{box-shadow:0 0 45px rgba(234,196,119,.14),inset 0 1px rgba(255,255,255,.1)}
+.price-placeholder{border-radius:16px}
+.trust-grid .panel{border-radius:19px}
+.notice.info,.notice.warning{backdrop-filter:blur(10px)}
+footer{border-color:rgba(145,181,223,.13)}
+@media(max-width:760px){
+  .page-head{margin:25px 0 18px;padding-bottom:14px}
+  .page-head p{font-size:10px}
+  .search-panel{padding:17px;border-radius:19px}
+  .seg{padding:9px 13px}
+  .metric-card{padding:14px;border-radius:15px}
+  .two-col{gap:11px}
+  .contact-banner{border-radius:15px}
+}
+@media(prefers-reduced-motion:reduce){
+  .lookup-examples button:hover,.tag:hover{transform:none}
+}
+
+
+/* مسمّينك service universe — a curated, truthful map of all twenty destinations */
+.service-universe{
+  margin:20px 0 22px;border:1px solid rgba(125,180,225,.2);
+  border-radius:23px;overflow:hidden;
+  background:radial-gradient(ellipse at 100% 0,rgba(86,144,204,.12),transparent 38%),linear-gradient(145deg,rgba(17,32,55,.92),rgba(10,20,37,.96));
+  box-shadow:0 18px 45px rgba(0,0,0,.2),inset 0 1px rgba(255,255,255,.04);
+}
+.service-universe>summary{
+  position:relative;display:flex;align-items:center;gap:20px;padding:21px 24px;cursor:pointer;list-style:none;
+}
+.service-universe>summary::-webkit-details-marker{display:none}
+.service-universe>summary:after{content:"+";font-size:24px;line-height:1;color:#8eece5;margin-right:auto;transition:transform .2s ease}
+.service-universe[open]>summary:after{content:"−"}
+.universe-summary-copy{display:grid;gap:6px}
+.universe-summary-copy .kicker{font-size:9px;letter-spacing:1.4px}
+.universe-summary-copy strong{font-size:20px;letter-spacing:-.5px}
+.universe-summary-copy>span:last-child{font-size:11px;color:#aebfd5}
+.universe-count{
+  width:57px;height:57px;flex:0 0 57px;display:grid;align-content:center;justify-items:center;
+  border-radius:17px;border:1px solid rgba(112,232,224,.32);
+  background:linear-gradient(145deg,rgba(100,216,212,.15),rgba(91,103,185,.12));
+  box-shadow:0 0 32px rgba(88,199,215,.1),inset 0 1px rgba(255,255,255,.1);
+}
+.universe-count b{font-size:23px;line-height:1.1;color:#a4f2ea}
+.universe-count small{font-size:9px;color:#aabbd2}
+.universe-content{padding:0 23px 23px;border-top:1px solid rgba(145,181,223,.13)}
+.universe-intro{max-width:850px;margin:16px 0 21px;font-size:11px;line-height:1.9;color:#a9bad2}
+.universe-group{margin-top:23px}
+.universe-group-head{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.universe-group-head>span{display:grid;place-items:center;width:28px;height:28px;border-radius:9px;background:rgba(104,171,220,.13);border:1px solid rgba(104,171,220,.18);color:#9edbf1;font-size:10px;font-weight:800}
+.universe-group-head h3{margin:0;font-size:14px}
+.universe-group-head small{margin-right:auto;color:#8299b9;font-size:9px}
+.universe-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.universe-card{
+  min-width:0;position:relative;display:flex;flex-direction:column;align-items:flex-start;
+  min-height:192px;padding:15px;border-radius:16px;
+  border:1px solid rgba(140,177,220,.15);
+  background:linear-gradient(145deg,rgba(22,39,65,.86),rgba(12,24,43,.94));
+  box-shadow:inset 0 1px rgba(255,255,255,.025);
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease;
+}
+.universe-card:hover{transform:translateY(-3px);border-color:rgba(112,214,224,.35);box-shadow:0 12px 28px rgba(0,0,0,.2)}
+.universe-id{font-size:9px;letter-spacing:1px;font-weight:800;color:#7697bd}
+.universe-status{display:inline-flex;align-items:center;min-height:23px;margin-top:8px;padding:4px 9px;border-radius:999px;font-size:8px;font-weight:750;border:1px solid transparent}
+.universe-status.preview{color:#9bdcf7;background:rgba(77,165,222,.1);border-color:rgba(77,165,222,.22)}
+.universe-status.spec{color:#c3b1ff;background:rgba(157,128,235,.1);border-color:rgba(157,128,235,.22)}
+.universe-status.draft{color:#f1d08c;background:rgba(226,184,100,.1);border-color:rgba(226,184,100,.22)}
+.universe-status.planned{color:#b3c1d2;background:rgba(151,169,194,.08);border-color:rgba(151,169,194,.17)}
+.universe-card h4{margin:10px 0 5px;font-size:12px;line-height:1.6}
+.universe-card p{margin:0;font-size:9px;line-height:1.8;color:#b1c0d5}
+.universe-card>small{margin-top:auto;padding-top:10px;font-size:8px;line-height:1.7;color:#8398b5}
+.universe-footnote{margin:22px 0 0;padding:13px 15px;border:1px solid rgba(112,232,224,.17);border-radius:13px;background:rgba(83,185,181,.055);font-size:10px;line-height:1.9;color:#a7d9d4}
+@media(max-width:1100px){.universe-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+  .service-universe{border-radius:18px;margin:15px 0}
+  .service-universe>summary{padding:16px;gap:12px}
+  .universe-summary-copy strong{font-size:15px}
+  .universe-summary-copy>span:last-child{font-size:10px;line-height:1.7}
+  .universe-count{width:47px;height:47px;flex-basis:47px;border-radius:14px}
+  .universe-count b{font-size:20px}
+  .universe-content{padding:0 13px 15px}
+  .universe-intro{font-size:10px}
+  .universe-group{margin-top:19px}
+  .universe-group-head h3{font-size:12px}
+  .universe-grid{grid-template-columns:1fr;gap:8px}
+  .universe-card{min-height:0;padding:13px}
+  .universe-card h4{font-size:12px}
+  .universe-card>small{margin-top:7px;padding-top:7px}
+  .universe-footnote{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.universe-card:hover{transform:none}.service-universe>summary:after{transition:none}}
+
+.pro-brand-mark{width:142px;height:142px;flex:0 0 142px;display:grid;place-items:center;overflow:hidden;border-radius:22px;border:1px solid #eac47772;background:#071327;box-shadow:0 14px 36px #0008,0 0 38px #267fda2b}.pro-brand-mark img{display:block;width:100%;height:100%;object-fit:contain}@media(max-width:760px){.pro-brand-mark{width:112px;height:112px;flex-basis:112px}}@media(max-width:420px){.pro-brand-mark{width:88px;height:88px;flex-basis:88px}}.plan-brand-pair{display:flex;align-items:flex-end;justify-content:center;gap:11px;flex:0 0 auto}.plan-brand{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0}.plan-brand img{display:block;object-fit:contain;border-radius:16px;background:#071327;border:1px solid #79aee955;box-shadow:0 12px 28px #0006}.plan-brand.standard img{width:104px;height:104px;border-color:#7eafe74d;box-shadow:0 10px 25px #0005}.plan-brand.pro img{width:142px;height:142px;border-color:#eac47772;box-shadow:0 14px 36px #0008,0 0 30px #267fda25}.plan-brand span{font-size:9px;color:#cbd8eb;letter-spacing:.25px}.plan-brand.pro span{color:#f0ce87;font-weight:700}@media(max-width:760px){.plan-brand.standard img{width:82px;height:82px}.plan-brand.pro img{width:112px;height:112px}}@media(max-width:420px){.plan-brand-pair{gap:7px}.plan-brand.standard img{width:66px;height:66px}.plan-brand.pro img{width:88px;height:88px}.plan-brand span{font-size:8px}}.plans-overview{margin:0 0 18px}.plans-overview-stage{width:100%;overflow-x:auto;overscroll-behavior-x:contain;border-radius:14px;background:#071327;display:grid;place-items:center}.plans-overview-image{display:block;width:100%;height:auto;min-width:600px;max-width:1100px}.plans-overview-status{padding:12px;text-align:center}.plans-overview-disclaimer{margin:10px 3px 0}@media(max-width:760px){.plans-overview-image{min-width:640px;width:100%}}</style>
+<style id="public-demo-style">.public-demo-notice{margin:14px 0 0;padding:13px 16px;border:1px solid #eac47766;border-radius:13px;background:linear-gradient(110deg,#3a2c1740,#17243a);color:#f6e6bd;font-size:11px;line-height:1.9;display:flex;flex-wrap:wrap;gap:6px 12px}.public-demo-notice strong{color:#ffe1a0}.public-demo-notice span{color:#d5c7a7}@media(max-width:760px){.public-demo-notice{margin-top:10px;padding:11px 12px;font-size:10px;display:block}.public-demo-notice strong{display:block;margin-bottom:3px}}</style>
+</head>
+<body>
+<a class="skip-link" href="#main-content">تجاوز إلى المحتوى الرئيسي</a>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#view-home" data-home-link aria-label="مسمّينك الرئيسية"><span class="brand-icon"><img src="./assets/msammeenek-app-icon.svg" alt="أيقونة تطبيق مسمّينك"></span><span><b>مسمّينك</b><small>معرفة • تحليل • حماية</small></span></a>
+    <div class="trial-mini"><span class="dot"></span><div><b id="trialMiniTitle">معاينة Pro</b><small id="trialMiniText">محاكاة محلية — لا اشتراك</small></div></div>
+    <nav class="main-nav" aria-label="التنقل الرئيسي">
+      <button type="button" class="nav-item active" data-view="home" aria-current="page"><span>⌂</span> الرئيسية</button>
+      <button type="button" class="nav-item" data-view="lookup"><span>⌕</span> كاشف الأرقام</button>
+      <button type="button" class="nav-item" data-view="whatsapp"><span>◉</span> فتح واتساب بدون حفظ</button>
+      <button type="button" class="nav-item" data-view="insight"><span>◉</span> سجل التفاعل</button>
+      <button type="button" class="nav-item" data-view="visitors"><span>◌</span> زوار ملفك</button>
+      <button type="button" class="nav-item" data-view="moderation"><span>⚑</span> تنقية الأسماء</button>
+      <button type="button" class="nav-item" data-view="pro"><span>◇</span> مستويات الباقات</button>
+      <button type="button" class="nav-item" data-view="privacy"><span>▣</span> الخصوصية والشفافية</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="trust-seal">✓</div><p><b>الصدق أولاً</b><br>لا نعرض ما لا نعرفه كحقيقة.</p><span class="version">نموذج تصوري — v0.1</span></div>
+  </aside>
+
+  <main id="main-content" class="main-area" tabindex="-1">
+    <header class="topbar">
+      <a class="mobile-brand" href="#view-home" data-home-link aria-label="مسمّينك الرئيسية"><span class="brand-icon"><img src="./assets/msammeenek-app-icon.svg" alt="أيقونة تطبيق مسمّينك"></span><b>مسمّينك</b></a>
+      <div class="crumb" id="crumb">الرئيسية <span>/</span> لوحة التحكم</div>
+      <div class="top-actions"><span class="demo-badge"><i></i> بيانات تجريبية</span><button type="button" class="avatar-btn" id="avatarDialogButton" title="حساب تجريبي" aria-haspopup="dialog" aria-controls="accountDialog">م</button></div>
+    </header>
+    <aside class="public-demo-notice" role="note" aria-label="تنبيه النسخة العامة"><strong>نسخة ويب عامة للعرض فقط</strong><span>الأسماء والأرقام والنتائج المعروضة عينات خيالية. لا تدخل بيانات شخصية أو حساسة. لا تتصل النسخة بقاعدة أرقام حقيقية ولا توفر حظراً أو حماية فعلية للمكالمات.</span></aside>
+    <div id="appFeedback" class="app-feedback" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+    <dialog id="accountDialog" aria-labelledby="accountDialogTitle">
+      <h2 id="accountDialogTitle">حساب تجريبي محلي</h2>
+      <p>هذه الواجهة نموذج تجريبي يعمل داخل المتصفح. لا يوجد تسجيل دخول أو حساب مستخدم أو خادم متصل، ولا يتم إنشاء جلسة فعلية أو إرسال بيانات شخصية.</p>
+      <div class="dialog-actions">
+        <button type="button" class="btn secondary" id="accountPrivacyButton">إعدادات الخصوصية</button>
+        <button type="button" class="btn ghost" id="closeAccountDialog">إغلاق</button>
+      </div>
+    </dialog>
+
+    <section class="view active" id="view-home">
+      <div class="hero-card">
+        <div class="hero-copy"><div class="eyebrow"><span class="hero-pulse" aria-hidden="true"></span> مساحة اكتشاف جديدة</div><h1>عالمك، بخطوة واحدة.<br><em>معرفة • تحليل • حماية</em></h1><p>من «كاشف الأرقام» إلى أدوات فهم التواصل والخصوصية؛ استكشف تجارب مسمّينك بواجهة واحدة، واعرف بوضوح ما هو متاح وما يزال قيد التطوير.</p><div class="hero-actions"><button type="button" class="btn primary" data-goto="lookup">ابدأ بالاكتشاف <span>←</span></button><a class="btn ghost" href="#discover-services">اكتشف التجربة</a></div></div>
+        <div class="hero-mark"><img class="hero-logo" src="./assets/msammeenek-app-icon.svg" alt="أيقونة تطبيق مسمّينك" width="512" height="512" fetchpriority="high"></div>
+      </div>
+      <div class="section-title"><div><span class="kicker">مساحة الاكتشاف</span><h2>وش تحب تكتشف اليوم؟</h2></div><span class="muted small">استكشف الأدوات واختر ما يناسبك</span></div>
+      <div class="service-grid">
+        <button type="button" class="service-card" data-goto="lookup"><span class="service-icon blue">⌕</span><b>كاشف الأرقام</b><small>اكتشف أسماء العرض التي شاركها مستخدمو مسمّينك لرقم هاتف.</small><em>فتح الخدمة ←</em></button>
+        <button type="button" class="service-card" data-goto="lookup" data-search-mode-target="name"><span class="service-icon cyan">▤</span><b>البحث عن اسم</b><small>ابحث عن نتائج مرتبطة باسم.</small><em>فتح الخدمة ←</em></button>
+        <button type="button" class="service-card" data-goto="whatsapp"><span class="service-icon green">◉</span><b>فتح واتساب بدون حفظ</b><small>افتح محادثة WhatsApp مباشرة برقم الجوال دون إضافته لجهات الاتصال.</small><em>فتح الخدمة ←</em></button>
+        <button type="button" class="service-card" data-goto="insight"><span class="service-icon violet">◉</span><b>مسمّينك Insight</b><small>إحصاءات المكالمات ونمط التواصل.</small><em>فتح الخدمة ←</em></button>
+        <button type="button" class="service-card" data-goto="visitors"><span class="service-icon cyan">◌</span><b>من زار ملفك؟</b><small>عدد زيارات الملف ومرات عرض رقمك داخل مسمّينك.</small><em>فتح الخدمة ←</em></button>
+        <button type="button" class="service-card" data-goto="moderation"><span class="service-icon gold">⚑</span><b>تنقية الأسماء</b><small>أبلغ عن اسم غير لائق لمراجعته.</small><em>فتح الخدمة ←</em></button>
+      </div>
+      <section class="discovery-section" id="discover-services" aria-labelledby="discoveryTitle">
+        <div class="discovery-heading"><span class="kicker">رحلة واضحة من السؤال إلى المعلومة</span><h2 id="discoveryTitle">اكتشف. افهم. تحكّم.</h2><p>ثلاث خطوات تساعدك على استخدام مسمّينك بفضول واعٍ، ومن دون تخمين أو وعود زائفة.</p></div>
+        <div class="discovery-grid">
+          <article class="discovery-card"><span class="discovery-number">01</span><span class="discovery-icon">⌕</span><div><b>ابدأ بالسؤال</b><h3>كاشف الأرقام</h3><p>استكشف أسماء العرض التي يشاركها المستخدمون لرقم، عندما تتوفر مساهمات مصرح بها.</p></div><small>مصدر المشاركة يهم</small></article>
+          <article class="discovery-card"><span class="discovery-number">02</span><span class="discovery-icon">◈</span><div><b>افهم ما تراه</b><h3>من أين جاءت المعلومة؟</h3><p>تعرّف على مصدر النتيجة وعدد المساهمات وحداثتها، ولا تخلط اسم العرض بالهوية المؤكدة.</p></div><small>المعلومة قبل الانطباع</small></article>
+          <article class="discovery-card"><span class="discovery-number">03</span><span class="discovery-icon">▣</span><div><b>احتفظ بالتحكّم</b><h3>خصوصيتك أولًا</h3><p>استكشف خيارات الإبلاغ والتصحيح والتحكم في بياناتك، مع توضيح ما هو متاح فعلًا.</p></div><small>القرار لك</small></article>
+        </div>
+        <details class="discovery-details"><summary>كيف نجعل تجربة مسمّينك مشوّقة من دون تضليل؟</summary><div><p>نقدم أمثلة تعليمية واضحة، ونشرح كيف تعمل كل خاصية، ونفصل بين البيانات الفعلية والمعاينات. لا نستخدم عدّادات وهمية أو تنبيهات مصطنعة أو عبارات توحي بأننا نعرف أكثر مما تسمح به مصادرنا.</p><p>في النموذج الحالي، البحث وبياناته التجريبية للشرح فقط؛ لا توجد قاعدة بيانات فعلية للأسماء والأرقام أو أحداث حقيقية للزوار.</p></div></details>
+      </section>
+      <details class="service-universe" id="wsh-service-universe">
+        <summary>
+          <span class="universe-summary-copy">
+            <small class="kicker">مسمّينك SERVICE UNIVERSE</small>
+            <strong>عالم مسمّينك — عشرون خدمة في خريطة واحدة</strong>
+            <span>استكشف ما نبنيه، واعرف حالة كل خدمة بشفافية.</span>
+          </span>
+          <span class="universe-count" aria-label="عشرون خدمة"><b>20</b><small>خدمة</small></span>
+          <span class="universe-open" aria-hidden="true">+</span>
+        </summary>
+        <div class="universe-content">
+          <p class="universe-intro">هذه خريطة المنتج وليست إعلانًا عن إتاحة جميع الخدمات. بطاقة كل خدمة توضح وضعها الحالي؛ لا تُعرض الخدمة كتشغيلية حتى تجتاز معايير الجودة والاختبار والخصوصية.</p>
+
+          <section class="universe-group" aria-labelledby="universe-numbers">
+            <div class="universe-group-head"><span>01</span><h3 id="universe-numbers">الأرقام والبحث</h3><small>3 خدمات</small></div>
+            <div class="universe-grid">
+              <article class="universe-card" data-service-id="WSH-01" data-state="preview"><span class="universe-id">MSM-01</span><span class="universe-status preview">معاينة محلية</span><h4>كاشف الأرقام</h4><p>استكشاف أسماء العرض التي شاركها المستخدمون عند توفر مصدر مصرح به.</p><small>العينات الحالية اصطناعية؛ لا يوجد دليل أرقام حي.</small></article>
+              <article class="universe-card" data-service-id="WSH-02" data-state="preview"><span class="universe-id">MSM-02</span><span class="universe-status preview">عينات ثابتة</span><h4>البحث بالاسم</h4><p>البحث عن اسم ضمن مصدر بيانات موثق ومصرح به.</p><small>النموذج الحالي يطابق عينات خيالية فقط.</small></article>
+              <article class="universe-card" data-service-id="WSH-03" data-state="spec"><span class="universe-id">MSM-03</span><span class="universe-status spec">مواصفة تقنية</span><h4>هوية المتصل</h4><p>عرض تعريف المتصل مع بيان المصدر والتغطية وحدود التحقق.</p><small>لا توجد خدمة تعريف مباشر متكاملة بعد.</small></article>
+            </div>
+          </section>
+
+          <section class="universe-group" aria-labelledby="universe-protection">
+            <div class="universe-group-head"><span>02</span><h3 id="universe-protection">الأرقام والحماية</h3><small>3 خدمات</small></div>
+            <div class="universe-grid">
+              <article class="universe-card" data-service-id="WSH-04" data-state="draft"><span class="universe-id">MSM-04</span><span class="universe-status draft">نواة + مواصفة</span><h4>التحذير من المكالمات المزعجة</h4><p>تمييز مؤشرات الاشتباه من التهديد المؤكد وفق مصدر موثق.</p><small>لا يوجد مصدر سمعة حي معتمد.</small></article>
+              <article class="universe-card" data-service-id="WSH-05" data-state="draft"><span class="universe-id">MSM-05</span><span class="universe-status draft">كود Android — PR #7</span><h4>قائمة حظر المكالمات الشخصية</h4><p>إدارة قائمة حظر يضيفها مالك الجهاز يدويًا.</p><small>اختبار المكالمات على جهاز فعلي ما زال مطلوبًا.</small></article>
+              <article class="universe-card" data-service-id="WSH-10" data-state="planned"><span class="universe-id">MSM-10</span><span class="universe-status planned">مخططة</span><h4>تصفية الرسائل النصية المزعجة</h4><p>تصفية الرسائل ضمن ما تسمح به صلاحيات وسياسات كل منصة.</p><small>تحتاج تقييمًا مستقلًا لـ iOS وAndroid.</small></article>
+            </div>
+          </section>
+
+          <section class="universe-group" aria-labelledby="universe-communication">
+            <div class="universe-group-head"><span>03</span><h3 id="universe-communication">التواصل والأرشفة</h3><small>3 خدمات</small></div>
+            <div class="universe-grid">
+              <article class="universe-card" data-service-id="WSH-06" data-state="draft"><span class="universe-id">MSM-06</span><span class="universe-status draft">كود وواجهة — PR #9</span><h4>فتح WhatsApp دون حفظ الرقم</h4><p>فتح رابط محادثة للرقم الذي يدخله المستخدم دون إضافته لجهات الاتصال.</p><small>لا يقرأ المحادثة ولا يرسل رسالة؛ اختبار الأجهزة مطلوب.</small></article>
+              <article class="universe-card" data-service-id="WSH-07" data-state="draft"><span class="universe-id">MSM-07</span><span class="universe-status draft">محلل محلي — PR #4</span><h4>تحليل المحادثة المستوردة</h4><p>تحليل ملف يختاره المستخدم أو نص يلصقه بنفسه داخل مسمّينك.</p><small>لا وصول تلقائي إلى حساب WhatsApp؛ الفرع غير مدمج.</small></article>
+              <article class="universe-card" data-service-id="WSH-09" data-state="planned"><span class="universe-id">MSM-09</span><span class="universe-status planned">دراسة جدوى</span><h4>مسمّينك Message Vault</h4><p>دراسة أرشفة الرسائل التي يختار المستخدم الاحتفاظ بها.</p><small>لا يوجد تنفيذ؛ لا يمكن استعادة ما لم يُلتقط مسبقًا.</small></article>
+            </div>
+          </section>
+
+          <section class="universe-group" aria-labelledby="universe-insight">
+            <div class="universe-group-head"><span>04</span><h3 id="universe-insight">مسمّينك Insight والتحليل</h3><small>5 خدمات</small></div>
+            <div class="universe-grid">
+              <article class="universe-card" data-service-id="WSH-08" data-state="spec"><span class="universe-id">MSM-08</span><span class="universe-status spec">نواة ومواصفة</span><h4>مؤشرات أنماط التواصل</h4><p>مؤشرات وصفية تعتمد على أحداث صريحة وفترة زمنية معلومة.</p><small>لا استنتاج للقراءة أو التجاهل أو النوايا من غياب الحدث.</small></article>
+              <article class="universe-card" data-service-id="WSH-11" data-state="spec"><span class="universe-id">MSM-11</span><span class="universe-status spec">مواصفة</span><h4>تحليل إحصاءات المكالمات</h4><p>إحصاءات للمكالمات من مصدر متاح ومصرح به.</p><small>لا يوجد سجل مكالمات موصول في النموذج الحالي.</small></article>
+              <article class="universe-card" data-service-id="WSH-12" data-state="draft"><span class="universe-id">MSM-12</span><span class="universe-status draft">تحليل مستورد — PR #4</span><h4>تحليل إحصاءات الرسائل</h4><p>إحصاءات ملف محادثة مستورد، مع فصلها عن أحداث التسليم والقراءة.</p><small>لا تتوفر أحداث قراءة أو تسليم حية من المحادثات الشخصية.</small></article>
+              <article class="universe-card" data-service-id="WSH-13" data-state="preview"><span class="universe-id">MSM-13</span><span class="universe-status preview">معاينة تصميم</span><h4>زوار الملف ومشاهدات الرقم</h4><p>قياس أحداث المشاهدة التي تحدث داخل مسمّينك فقط.</p><small>لا توجد حسابات أو أحداث زيارات حقيقية.</small></article>
+              <article class="universe-card" data-service-id="WSH-14" data-state="preview"><span class="universe-id">MSM-14</span><span class="universe-status preview">أمثلة ثابتة</span><h4>الانطباعات اللغوية</h4><p>مؤشرات مرتبطة بشواهد لغوية مباشرة وسياق واضح.</p><small>لا يوجد نموذج AI إنتاجي أو تصنيف فعلي للمحادثات.</small></article>
+            </div>
+          </section>
+
+          <section class="universe-group" aria-labelledby="universe-trust">
+            <div class="universe-group-head"><span>05</span><h3 id="universe-trust">الثقة والخصوصية</h3><small>3 خدمات</small></div>
+            <div class="universe-grid">
+              <article class="universe-card" data-service-id="WSH-15" data-state="preview"><span class="universe-id">MSM-15</span><span class="universe-status preview">معاينة محلية</span><h4>مركز حقوق الخصوصية</h4><p>استعراض مسارات الاطلاع والتصحيح والحذف والاعتراض وغيرها.</p><small>لا يستقبل طلبات فعلية أو يصدر أرقام متابعة.</small></article>
+              <article class="universe-card" data-service-id="WSH-16" data-state="preview"><span class="universe-id">MSM-16</span><span class="universe-status preview">صندوق تجريبي</span><h4>الإبلاغ عن اسم أو رقم</h4><p>تجربة توضيحية لتقديم بلاغ عن محتوى يحتاج مراجعة.</p><small>البيانات محلية في ذاكرة الصفحة؛ لا توجد تذكرة خادم.</small></article>
+              <article class="universe-card" data-service-id="WSH-17" data-state="preview"><span class="universe-id">MSM-17</span><span class="universe-status preview">سيناريوهات ثابتة</span><h4>مراجعة البلاغات وتنقية الأسماء</h4><p>معاينة خطوات مراجعة المحتوى وتصحيح المخالفات.</p><small>لا يوجد فريق مراجعة أو سير عمل تشغيلي.</small></article>
+            </div>
+          </section>
+
+          <section class="universe-group" aria-labelledby="universe-membership">
+            <div class="universe-group-head"><span>06</span><h3 id="universe-membership">العضوية وتجربة العميل</h3><small>3 خدمات</small></div>
+            <div class="universe-grid">
+              <article class="universe-card" data-service-id="WSH-18" data-state="preview"><span class="universe-id">MSM-18</span><span class="universe-status preview">معاينة خطة</span><h4>مسمّينك Pro</h4><p>تصور خطة عضوية واضحة المزايا والسعر والشروط.</p><small>لا توجد باقة مفعلة أو فوترة أو تجربة مدفوعة.</small></article>
+              <article class="universe-card" data-service-id="WSH-19" data-state="planned"><span class="universe-id">MSM-19</span><span class="universe-status planned">غير منفذة</span><h4>إدارة الاشتراكات والفوترة</h4><p>إدارة الاشتراك والفواتير والإلغاء والاسترداد بشفافية.</p><small>لا يوجد مزود دفع أو سجل اشتراك.</small></article>
+              <article class="universe-card" data-service-id="WSH-20" data-state="planned"><span class="universe-id">MSM-20</span><span class="universe-status planned">مخططة</span><h4>مركز المساعدة والدعم</h4><p>قناة دعم واضحة مع متابعة طلبات العملاء وحلها.</p><small>لا توجد قناة دعم أو تذاكر تشغيلية معتمدة.</small></article>
+            </div>
+          </section>
+          <p class="universe-footnote">مبدأ مسمّينك: لا نسمّي المعاينة خدمة تشغيلية، ولا نرفع حالة أي خدمة قبل اجتياز اختبارات الجودة والخصوصية والاعتمادية. الحقوق الأساسية لا تُربط باشتراك مدفوع.</p>
+        </div>
+      </details>
+
+            <div class="feature-row">
+        <article class="panel compact"><div class="panel-icon">⌁</div><div><b>حماية وإدارة الأرقام</b><p>إبلاغ، حظر، حفظ ومشاركة — وفق صلاحيات الجهاز.</p></div></article>
+        <article class="panel compact"><div class="panel-icon">◈</div><div><b>مصادر وموثوقية</b><p>نوضح ما نعرفه، ومصدره، وما لا يمكن تأكيده.</p></div></article>
+        <article class="panel compact"><div class="panel-icon">▣</div><div><b>إزالة الإعلانات</b><p>خيار مقترح للخطة؛ لا توجد إعلانات أو خدمة اشتراك مفعّلة في النموذج.</p></div></article>
+      </div>
+      <div class="notice info"><b>تنبيه الشفافية:</b> هذه نسخة استعراض ببيانات مصطنعة. لم يتم ربطها بقاعدة أرقام حقيقية أو بسجل الهاتف أو حساب WhatsApp أو نظام دفع. خدمة فتح المحادثة تستخدم رابط wa.me فقط.</div>
+    </section>
+
+    <section class="view" id="view-lookup">
+      <div class="page-head"><div><span class="kicker">مسمّينك NUMBER LOOKUP</span><h1>كاشف الأرقام</h1><p>ابحث برقم الهاتف لمعرفة أسماء العرض التي شاركها مستخدمو مسمّينك. البحث بالاسم خيار مساعد، والنتائج في هذا النموذج مصطنعة وليست من سجلات الهواتف الفعلية.</p></div><span class="status-chip">تجربة واجهة</span></div>
+      <div class="panel search-panel">
+        <div class="segmented" role="group" aria-label="وضع البحث"><button type="button" class="seg active" data-search-mode="number" aria-pressed="true">البحث عن رقم</button><button type="button" class="seg" data-search-mode="name" aria-pressed="false">البحث عن اسم</button></div>
+        <form id="searchForm" class="search-form"><label for="searchInput" id="searchLabel">أدخل رقم الهاتف</label><div class="search-field"><input id="searchInput" autocomplete="off" placeholder="مثال: 05X XXX XXXX"><button class="btn primary" type="submit">بحث <span>⌕</span></button></div><small id="searchHint">المعالجة محلية. استخدم الأزرار أدناه لتجربة أرقام خيالية محجوزة للاختبار فقط.</small></form>
+        <div class="lookup-examples" id="numberLookupExamples" aria-label="أمثلة أرقام اختبار محلية">
+          <span>جرّب حالة:</span>
+          <button type="button" data-lookup-example="+12025550123"><span data-lookup-example-label>نتائج مجمّعة</span></button>
+          <button type="button" data-lookup-example="+12025550124"><span data-lookup-example-label>بيانات غير كافية</span></button>
+          <button type="button" data-lookup-example="+12025550125"><span data-lookup-example-label>لا توجد بيانات</span></button>
+          <button type="button" data-lookup-example="+12025550126"><span data-lookup-example-label>تعذّر المصدر</span></button>
+        </div>
+        <div class="lookup-examples" id="nameLookupExamples" aria-label="أمثلة أسماء اختبار محلية" hidden>
+          <span>جرّب اسمًا:</span>
+          <button type="button" data-name-example="متجر افتراضي">متجر افتراضي</button>
+          <button type="button" data-name-example="مقهى تجريبي">مقهى تجريبي</button>
+          <button type="button" data-name-example="خدمة دعم">خدمة دعم</button>
+        </div>
+      </div>
+      <div class="panel result-panel" id="searchResult" role="status" aria-live="polite" aria-atomic="true"><div class="empty-state"><span>⌕</span><b>ابدأ البحث</b><p>ستظهر هنا بطاقة نتيجة توضيحية بعد إدخال عبارة البحث.</p></div></div>
+      <div class="notice info"><b>كيف ستعمل الخدمة؟</b> ستعرض مسمّينك فقط تسميات يشاركها المستخدمون عبر آلية مشاركة مصرح بها، مع بيان عدد المساهمات ومصدرها وحدود موثوقيتها. لم نقرأ جهات اتصال أو سجلات هاتف. لا يستطيع النموذج قراءة دفاتر عناوين الآخرين، ولا توجد حاليًا قاعدة بيانات بحث حقيقية متصلة به.</div>
+      <section class="panel contribution-panel" aria-labelledby="contributionPreviewTitle">
+        <div class="panel-head">
+          <div><span class="kicker">مشاركة واعية</span><h2 id="contributionPreviewTitle">قبل أن تشارك اسمًا</h2></div>
+          <span class="status-chip">معاينة فقط</span>
+        </div>
+        <p class="contribution-intro">أي مشاركة مستقبلية يجب أن تشرح بوضوح ما الذي سيُرسل، ولماذا، وكيف سيظهر، وما حقوق صاحب الرقم. هذه الخطوات تشرح التجربة ولا تجمع بيانات حقيقية.</p>
+        <div class="contribution-steps">
+          <article><span>01</span><b>اعرف ما ستشاركه</b><p>رقم مستهدف واسم عرض محدد، دون رفع دفتر العناوين كاملًا.</p></article>
+          <article><span>02</span><b>افهم ما سيظهر</b><p>توضيح الحقول المعروضة ومصدرها وحدود دلالتها قبل أي إجراء.</p></article>
+          <article><span>03</span><b>تحقق من الحقوق</b><p>لا تكفي موافقة المساهم وحدها تلقائيًا لنشر بيانات شخص آخر؛ يلزم حسم المسوغ والإشعار والحقوق أولًا.</p></article>
+        </div>
+        <details class="contribution-demo" id="contributionPreviewDetails">
+          <summary>جرّب معاينة الإفصاح ببيانات خيالية</summary>
+          <div class="contribution-demo-body">
+            <p class="small muted">اختر عينة محجوزة للاختبار. لا تدخل رقمًا حقيقيًا أو اسم شخص حقيقي.</p>
+            <label for="contributionExample">العينة الافتراضية</label>
+            <select id="contributionExample" class="contribution-select"></select>
+            <label class="contribution-check" for="contributionPreviewAcknowledged">
+              <input id="contributionPreviewAcknowledged" type="checkbox">
+              فهمت أن هذه معاينة ببيانات خيالية فقط، وليست مشاركة حقيقية.
+            </label>
+            <button type="button" class="btn secondary" id="showContributionPreview">اعرض ملخص الإفصاح</button>
+            <div id="contributionPreviewResult" class="contribution-preview-result" role="status" aria-live="polite" hidden></div>
+          </div>
+        </details>
+        <div class="notice warning"><b>حدود واضحة:</b> لا يمكن إرسال مساهمة أو حفظها من هذه الشاشة. التأشير على مربع المعاينة ليس موافقة قانونية من صاحب الرقم، ولا يثبت وجود مسوغ نظامي لمعالجة بياناته.</div>
+      </section>
+    </section>
+
+    <section class="view" id="view-whatsapp">
+      <div class="page-head">
+        <div>
+          <span class="kicker">WHATSAPP CLICK TO CHAT</span>
+          <h1>فتح واتساب بدون حفظ الرقم</h1>
+          <p>أدخل رقم الجوال، ثم افتح محادثة WhatsApp مباشرة دون إضافته إلى جهات الاتصال.</p>
+        </div>
+        <span class="status-chip">رابط مباشر</span>
+      </div>
+
+      <div class="whatsapp-direct-grid">
+        <section class="panel whatsapp-direct-panel" aria-labelledby="whatsappDirectTitle">
+          <div class="panel-head">
+            <div><span class="kicker">OPEN A CHAT</span><h2 id="whatsappDirectTitle">أدخل رقم الهاتف الجوال</h2></div>
+            <span class="service-icon green small-icon">◉</span>
+          </div>
+          <p class="muted small">اختر مفتاح الدولة واكتب الرقم. يقبل مسمّينك الأرقام المحلية أو الدولية، ويهيئها تلقائيًا لصيغة رابط WhatsApp.</p>
+          <form id="whatsappDirectChatForm" class="whatsapp-direct-form" novalidate>
+            <div class="whatsapp-number-row">
+              <label for="whatsappCountryCode">مفتاح الدولة
+                <select id="whatsappCountryCode" name="countryCode">
+                  <option value="+966" selected>🇸🇦 +966 السعودية</option>
+                  <option value="+971">🇦🇪 +971 الإمارات</option>
+                  <option value="+965">🇰🇼 +965 الكويت</option>
+                  <option value="+973">🇧🇭 +973 البحرين</option>
+                  <option value="+974">🇶🇦 +974 قطر</option>
+                  <option value="+968">🇴🇲 +968 عُمان</option>
+                  <option value="+92">🇵🇰 +92 باكستان</option>
+                  <option value="+20">🇪🇬 +20 مصر</option>
+                  <option value="+91">🇮🇳 +91 الهند</option>
+                  <option value="+44">🇬🇧 +44 المملكة المتحدة</option>
+                  <option value="+1">🇺🇸 +1 الولايات المتحدة / كندا</option>
+                </select>
+              </label>
+              <label for="whatsappDirectChatNumber">رقم الجوال
+                <input id="whatsappDirectChatNumber" name="phoneNumber" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" maxlength="32" placeholder="05XXXXXXXX" aria-describedby="whatsappNumberHint" required>
+              </label>
+            </div>
+            <small id="whatsappNumberHint" class="muted small">يمكنك كتابة الرقم بصيغة محلية أو لصق الرقم الدولي كاملًا مع +.</small>
+            <button type="submit" class="btn whatsapp-open-button"><span aria-hidden="true">◉</span> قم بالفتح بواسطة واتساب</button>
+          </form>
+          <div id="whatsappDirectChatStatus" class="app-feedback whatsapp-status" role="status" aria-live="polite" hidden></div>
+          <div class="notice info whatsapp-privacy-note">
+            <b>ماذا يحدث عند الضغط؟</b>
+            عند الضغط، يُدرج الرقم الدولي الذي أدخلته داخل رابط wa.me ويُفتح نطاق WhatsApp عبر المتصفح أو التطبيق. لن يحفظ مسمّينك الرقم في جهات الاتصال أو يقرأ محادثاتك أو يرسل رسالة نيابةً عنك.
+          </div>
+        </section>
+
+        <section class="panel whatsapp-direct-panel" aria-labelledby="whatsappRecentTitle">
+          <div class="whatsapp-recent-head">
+            <h2 id="whatsappRecentTitle">الأرقام التي طلبت فتحها مؤخرًا</h2>
+            <button type="button" id="clearWhatsAppRecent" class="btn ghost" disabled>مسح السجل</button>
+          </div>
+          <div id="whatsappRecentList" aria-live="polite">
+            <div class="empty-state whatsapp-empty"><span>◉</span><b>لا توجد أرقام فُتحت من مسمّينك في هذه الجلسة</b><p>عند طلب فتح رقم، سيظهر هنا مؤقتًا.</p></div>
+          </div>
+          <div class="notice warning whatsapp-privacy-note">
+            هذا السجل يسجل الأرقام التي طلبت فتحها من مسمّينك فقط، وليس سجل محادثات WhatsApp. يبقى في ذاكرة الصفحة الحالية ويُمسح عند إعادة تحميلها أو إغلاقها.
+          </div>
+        </section>
+      </div>
+      <div class="notice info">
+        <b>حدود الخدمة:</b> لا يتحقق مسمّينك مسبقًا من امتلاك الرقم حساب WhatsApp. إذا لم يكن الرقم مسجلًا في WhatsApp أو لم يفتح التطبيق تلقائيًا، يمكنك استخدام رابط المتابعة الذي يظهر بعد الطلب.
+      </div>
+    </section>
+
+    <section class="view" id="view-insight">
+      <div class="page-head"><div><span class="kicker">مسمّينك INSIGHT</span><h1>سجل تفاعل المتصل</h1><p>افهم كثافة التواصل وسجّل تصنيفك الشخصي — دون تخمين مشاعر الآخرين.</p></div><span class="private-chip">▣ خاص بالمستخدم</span></div>
+      <div class="contact-banner panel"><div class="contact-avatar">05</div><div class="contact-name"><b>رقم تجريبي — غير حقيقي</b><span>+966 5X XXX 142</span><small>مثال لشرح طريقة العرض فقط</small></div><span class="label demo-label">بيانات عرض</span></div>
+      <div class="metric-grid">
+        <article class="metric-card"><small>إجمالي المكالمات</small><b id="mCalls">18</b><span>في السجل التجريبي</span></article>
+        <article class="metric-card"><small>مدة المكالمات المجابة</small><b id="mDuration">46 د 19 ث</b><span>لا تشمل الفائتة</span></article>
+        <article class="metric-card"><small>الرسائل التجريبية</small><b id="mMessages">46</b><span>إدخالات مصطنعة داخل النموذج</span></article>
+        <article class="metric-card"><small>مؤشر كثافة التواصل</small><b id="mUrgency">76/100</b><span id="mUrgencyLevel">مرتفع — توضيحي</span></article>
+      </div>
+      <div class="two-col">
+        <article class="panel"><div class="panel-head"><div><span class="kicker">CONTACT PATTERN</span><h2>نمط التفاعل</h2></div><span class="label gold-label">مؤشر تجريبي</span></div><div class="pattern-score"><div class="score-circle"><b id="scoreValue">76</b><small>/100</small></div><div><b id="suggestionTitle">نشاط تواصل مرتفع</b><p id="suggestionDetail">هذا وصف لكثافة النشاط فقط، ولا يحدد نية المتصل أو حالته النفسية.</p></div></div><div class="evidence-list" id="evidenceList"><span>• 18 مكالمة في السجل التجريبي</span><span>• 46 رسالة في المثال التجريبي</span></div><div class="notice info small-notice" id="ignoreSuggestion">مؤشر الكثافة يصف عدد الأحداث المسجلة فقط؛ لا يوصي بتجاهل الرقم ولا يستنتج نية صاحبه.</div></article>
+        <article class="panel ai-impression-panel">
+          <div class="panel-head"><div><span class="kicker">TEXT CUE PREVIEW</span><h2>مؤشرات لغوية من العينة</h2><p class="muted small">يعرض المثال شواهد لغوية مباشرة من نصوص مصطنعة، لا تحليلًا آليًا لمحادثة حقيقية.</p></div><span class="label demo-label">بيانات اصطناعية فقط</span></div>
+          <form id="aiImpressionForm" class="stack-form">
+            <label>عينة رسائل اصطناعية للاختبار
+              <select id="aiImpressionScenario">
+                <option value="insufficient">محادثة قصيرة — بيانات غير كافية</option>
+                <option value="interested">أسئلة متابعة واهتمام بالتفاصيل</option>
+                <option value="jealous">عبارات غيرة وانزعاج من تواصل آخر</option>
+                <option value="respectful">عبارات مهذبة واحترام للحدود</option>
+                <option value="hesitant">تردد وتأجيل في الإجابة</option>
+              </select>
+            </label>
+            <button class="btn secondary" type="submit">اعرض المؤشرات التوضيحية</button>
+          </form>
+          <div class="notice info small-notice" id="aiSampleText">العينة: «مرحباً، كيف حالك؟» — عينة قصيرة جدًا.</div>
+          <div class="metric-grid">
+            <article class="metric-card"><small>الانطباع المقترح</small><b id="aiImpressionLabel">بيانات غير كافية</b><span>وصف احتمالي لأسلوب النص</span></article>
+            <article class="metric-card"><small>حالة المثال</small><b id="aiImpressionSampleStatus">مثال ثابت</b><span>لا توجد درجة ثقة أو نسبة احتمالية</span></article>
+          </div>
+          <div class="notice info" id="aiImpressionEvidence">لا يصدر مسمّينك حكمًا من عينة قصيرة.</div>
+          <p class="muted tiny" id="aiImpressionCaution">هذه أمثلة ثابتة ببيانات مصطنعة، وليست نموذج ذكاء اصطناعي أو تحليلًا فعليًا لمحادثة. لا تثبت مشاعر الشخص أو نيته أو شخصيته.</p>
+        </article>
+      </div>
+      <article class="panel message-insight-demo">
+        <div class="panel-head"><div><span class="kicker">MESSAGE RESPONSE PATTERNS</span><h2>تحليل القراءة والاستجابة</h2><p class="muted small">اختر سيناريو توضيحياً لترى كيف يفسّر مسمّينك Insight أحداث القراءة والرد.</p></div><span class="label demo-label">محاكاة فقط</span></div>
+        <form id="messageInsightDemoForm" class="form-grid">
+          <label>سيناريو التفاعل
+            <select id="messageInsightScenario">
+              <option value="quick_reply">قرأ ثم رد بسرعة</option>
+              <option value="moderate_reply">قرأ ثم رد بعد مدة متوسطة</option>
+              <option value="slow_reply">قرأ ثم رد بعد مدة أطول</option>
+              <option value="read_no_reply">قراءة دون رد مرصود خلال 24 ساعة</option>
+              <option value="awaiting_reply">قرأ ولم تنتهِ مهلة الانتظار</option>
+              <option value="unlinked_activity">نشاط وارد لا يمكن ربطه بالرسالة</option>
+              <option value="no_read_signal">تم التسليم دون إشارة قراءة</option>
+            </select>
+          </label>
+          <div><button class="btn secondary full" type="submit">تحليل المثال</button></div>
+        </form>
+        <div class="metric-grid">
+          <article class="metric-card"><small>رد سريع</small><b id="messageInsightFast">0</b><span>بعد إشارة القراءة</span></article>
+          <article class="metric-card"><small>رد متوسط</small><b id="messageInsightModerate">0</b><span>بعد إشارة القراءة</span></article>
+          <article class="metric-card"><small>رد أبطأ</small><b id="messageInsightSlow">0</b><span>بعد إشارة القراءة</span></article>
+          <article class="metric-card"><small>لا رد مرتبط مرصود</small><b id="messageInsightNoReply">0</b><span>ضمن نافذة 24 ساعة</span></article>
+          <article class="metric-card"><small>بانتظار الرد</small><b id="messageInsightAwaiting">0</b><span>المهلة لم تنتهِ</span></article>
+          <article class="metric-card"><small>نشاط غير مرتبط</small><b id="messageInsightUnlinked">0</b><span>لا نستنتج أنه رد على الرسالة</span></article>
+          <article class="metric-card"><small>دون إشارة قراءة</small><b id="messageInsightNoRead">0</b><span>لا يعني أن الرسالة لم تُقرأ</span></article>
+        </div>
+        <div class="feedback" id="messageInsightDemoStatus" role="status" aria-live="polite">اختر سيناريو ثم حلّله.</div>
+        <p class="muted tiny" id="messageInsightDemoDetail">كل الأحداث اصطناعية ومحلية داخل النموذج. لا يوجد اتصال بواتساب أو iMessage أو سجل الهاتف.</p>
+      </article>
+      <div class="two-col forms-row">
+        <article class="panel"><div class="panel-head"><div><span class="kicker">CALL LOG DEMO</span><h2>إضافة مكالمة تجريبية</h2></div><span class="service-icon blue small-icon">＋</span></div><form id="callForm" class="stack-form"><div class="form-grid"><label>الاتجاه<select id="callDirection"><option value="incoming">واردة</option><option value="outgoing">صادرة</option></select></label><label>النتيجة<select id="callStatus"><option value="missed">فائتة</option><option value="answered">تم الرد</option><option value="rejected">مرفوضة</option></select></label></div><label>مدة المكالمة بالثواني<input id="callDuration" type="number" min="0" max="7200" value="15"></label><button class="btn secondary" type="submit">إضافة إلى المثال</button></form></article>
+        <article class="panel"><div class="panel-head"><div><span class="kicker">MESSAGE ACTIVITY DEMO</span><h2>إضافة نشاط رسائل تجريبي</h2></div><span class="service-icon green small-icon">＋</span></div><form id="messageForm" class="stack-form"><div class="form-grid"><label>الاتجاه<select id="messageDirection"><option value="incoming">واردة</option><option value="outgoing">صادرة</option></select></label><label>عدد الرسائل<input id="messageCount" type="number" min="1" max="100" value="5"></label></div><button class="btn secondary" type="submit">إضافة إلى المثال</button></form><small class="muted">لا يتصل هذا النموذج بتطبيق WhatsApp ولا يقرأ محادثاته.</small></article>
+      </div>
+      <div class="notice info">على Android يخضع سجل المكالمات لقيود Google Play وقد يتطلب أن يكون التطبيق هو تطبيق الهاتف الافتراضي وألا يستخدم البيانات للإعلانات. وعلى iPhone لا توفر CallKit سجل المكالمات الخلوية العام للتطبيقات. راجع وثائق المنصة قبل اعتماد الميزة.</div>
+      <article class="panel conversation-analyzer" aria-labelledby="conversationAnalyzerTitle">
+        <div class="panel-head">
+          <div><span class="kicker">LOCAL CONVERSATION REVIEW</span><h2 id="conversationAnalyzerTitle">تحليل المحادثة</h2><p class="muted small">تحليل وصفي للنص الذي تختاره بنفسك، دون قراءة أي تطبيق آخر.</p></div>
+          <span class="label demo-label">محلي داخل الجلسة</span>
+        </div>
+        <div class="notice warning" id="conversationPrivacyDisclosure">
+          <b>إفصاح الخصوصية قبل التحليل:</b>
+          تتم المعالجة داخل ذاكرة جلسة المتصفح فقط. لا يرفع تطبيق «مسمّينك» النص أو الملف إلى أي خادم وولا يحفظه تخزينًا دائمًا، ولا يتصل تطبيق «مسمّينك» بحساب WhatsApp الشخصي أو يقرأ المحادثات تلقائيًا. أنت تختار النص وتلصقه أو تختار ملف تصدير .txt بنفسك. المحلل قواعد وصفية محلية وليس نموذج AI سحابيًا. لا تستخدم إلا محتوى يحق لك معالجته.
+        </div>
+        <form id="conversationAnalyzerForm" class="stack-form" novalidate>
+          <label for="conversationText">الصق نص المحادثة هنا</label>
+          <textarea id="conversationText" class="conversation-textarea" rows="8" dir="auto" placeholder="الصق نصًا منسوخًا من WhatsApp أو أي تطبيق مراسلة آخر…"></textarea>
+          <label for="conversationFile">أو استورد ملف تصدير دردشة WhatsApp بصيغة TXT</label>
+          <input id="conversationFile" class="conversation-file" type="file" accept=".txt,text/plain">
+          <div class="form-grid conversation-demo-controls">
+            <label for="conversationDemo">جرّب محادثة اصطناعية
+              <select id="conversationDemo">
+                <option value="">اختر عينة تجريبية</option>
+                <option value="arabic-respect">حوار عربي — متابعة وتقدير</option>
+                <option value="arabic-hesitation">حوار عربي — تردد في الصياغة</option>
+                <option value="english-planning">English chat — planning</option>
+              </select>
+            </label>
+            <div class="conversation-demo-actions">
+              <button class="btn secondary" type="button" id="loadConversationDemo">تحميل العينة</button>
+            </div>
+          </div>
+          <div class="conversation-actions">
+            <button class="btn primary" type="submit">حلّل المحادثة</button>
+            <button class="btn ghost" type="button" id="clearConversationAnalysis">مسح المدخلات والنتائج</button>
+          </div>
+        </form>
+        <div id="conversationAnalyzerStatus" class="feedback" role="status" aria-live="polite">اختر نصًا أو ملفًا أو عينة اصطناعية، ثم ابدأ التحليل. لا تُرسل البيانات خارج المتصفح.</div>
+        <section id="conversationAnalyzerResults" class="conversation-results" aria-label="نتائج تحليل المحادثة" hidden></section>
+      </article>
+    </section>
+
+    <section class="view" id="view-visitors">
+      <div class="page-head"><div><span class="kicker">PROFILE & NUMBER ACTIVITY</span><h1>من زار ملفك؟ ومن اطّلع على رقمك؟</h1><p>تابع التفاعل الذي يحدث داخل منصة مسمّينك، مع احترام خصوصية الزوار.</p></div><span class="label demo-label">محاكاة فقط</span></div>
+      <div class="metric-grid">
+        <article class="metric-card"><small>زيارات ملفك</small><b id="profileVisitCount">—</b><span>داخل مسمّينك فقط</span></article>
+        <article class="metric-card"><small>مرات عرض رقمك</small><b id="numberViewCount">—</b><span>داخل مسمّينك فقط</span></article>
+        <article class="metric-card"><small>زوار وافقوا على إظهار هويتهم</small><b id="identifiedVisitorCount">—</b><span>حسب إعدادات الخصوصية</span></article>
+        <article class="metric-card"><small>نشاط خارج مسمّينك</small><b>غير متاح</b><span>لا يمكن رصده</span></article>
+      </div>
+      <div class="two-col">
+        <article class="panel">
+          <div class="panel-head"><div><span class="kicker">VISITOR LOG</span><h2>سجل زيارات الملف</h2></div><span class="private-chip">خصوصية الزوار</span></div>
+          <div class="empty-state"><span>◌</span><b>لا توجد زيارات حقيقية مرتبطة</b><p>هذه نسخة تجريبية بلا حسابات أو سجل زوار.</p></div>
+          <div class="notice info">قد يظهر اسم الزائر داخل مسمّينك فقط عندما يكون مسجلاً ويوافق على مشاركة هويته. وإلا نعرض إحصاءً مجمعًا بلا كشف هويته.</div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><div><span class="kicker">NUMBER VIEWS</span><h2>مرات عرض رقمك</h2></div><span class="private-chip">حدث منفصل</span></div>
+          <div class="empty-state"><span>◎</span><b>لا توجد أحداث عرض مسجلة</b><p>عرض الرقم داخل مسمّينك يختلف عن زيارة الملف.</p></div>
+          <div class="notice warning">لا يستطيع مسمّينك معرفة من حفظ رقمك أو نسخه أو فتحه من جهات الاتصال أو تطبيق آخر أو خارج المنصة.</div>
+        </article>
+      </div>
+      <article class="panel">
+        <div class="panel-head"><div><span class="kicker">TRANSPARENT TRACKING</span><h2>كيف تعمل الخدمة؟</h2></div></div>
+        <ol class="steps">
+          <li><b>زيارة داخل مسمّينك</b><span>نسجل حدث زيارة صفحة الملف عند فتحها داخل المنصة فقط.</span></li>
+          <li><b>عرض الرقم داخل مسمّينك</b><span>نسجل حدث عرض الرقم بشكل منفصل عن زيارة الملف.</span></li>
+          <li><b>هوية الزائر اختيارية</b><span>لا نكشف اسم الزائر إلا وفق إعداد واضح وموافقة تسمح بذلك.</span></li>
+          <li><b>لا تتبع خارجي</b><span>لا نستخدم روابط خفية أو أدوات تتبع لمعرفة ما يحدث خارج مسمّينك.</span></li>
+        </ol>
+      </article>
+      <div class="notice info">في النموذج الحالي، الأرقام والسجلات غير متصلة بمستخدمين حقيقيين. تشغيل هذه الخدمة فعليًا يتطلب نظام حسابات وتسجيل أحداث على خادم مسمّينك مستقل — وليس Firebase — مع سياسات احتفاظ وحذف وصلاحيات واضحة.</div>
+    </section>
+
+    <section class="view" id="view-moderation">
+      <div class="page-head"><div><span class="kicker">NAME CLEANUP</span><h1>تنقية الأسماء</h1><p>جهّز بلاغًا توضيحيًا محليًا؛ لا يُرسل البلاغ للمراجعة الفعلية في هذا النموذج.</p></div><span class="status-chip">محاكاة محلية</span></div>
+      <article class="panel moderation-preview-panel">
+        <div class="panel-head"><div><span class="kicker">FAIR REVIEW FLOW</span><h2>استكشف مسار المراجعة</h2></div><span class="status-chip">أمثلة خيالية</span></div>
+        <p class="muted small">اختر حالة لمعرفة خطوات المراجعة والاعتراض المقترحة. لا يُنشأ بلاغ ولا تُحذف أي تسمية هنا.</p>
+        <label for="moderationPreviewCase">نوع الحالة التوضيحية</label>
+        <select id="moderationPreviewCase" class="contribution-select"></select>
+        <button type="button" class="btn secondary" id="showModerationPreview">عرض خطوات المراجعة</button>
+        <div id="moderationPreviewResult" class="moderation-preview-result" role="status" aria-live="polite" hidden></div>
+      </article>
+      <div class="two-col"><article class="panel"><div class="panel-head"><div><span class="kicker">REPORT A NAME</span><h2>إرسال بلاغ تجريبي</h2></div><span class="service-icon gold small-icon">⚑</span></div><form id="reportForm" class="stack-form"><label>الاسم الظاهر<input id="reportedName" required maxlength="70" placeholder="أدخل الاسم الذي تريد الإبلاغ عنه"></label><label>سبب البلاغ<select id="reportReason"><option value="اسم غير لائق">اسم غير لائق</option><option value="ألفاظ مسيئة">ألفاظ مسيئة</option><option value="انتحال أو تضليل">انتحال أو تضليل</option><option value="معلومة غير صحيحة">معلومة غير صحيحة</option><option value="سبب آخر">سبب آخر</option></select></label><label>تفاصيل إضافية اختيارية<textarea id="reportDetails" rows="3" maxlength="300" placeholder="اشرح سبب البلاغ دون مشاركة بيانات حساسة"></textarea></label><button class="btn primary" type="submit">تجهيز البلاغ</button></form><div id="reportFeedback" class="feedback" hidden></div>
+          <div class="notice warning small-notice">استخدم اسم عرض تجريبيًا فقط. لا تدخل أرقام هواتف أو بيانات حساسة. القائمة التالية مؤقتة داخل جلسة الصفحة ولا تُرسل أو تُحفظ.</div>
+          <div id="moderationQueue" class="moderation-queue" aria-live="polite" aria-label="قائمة البلاغات التجريبية"></div></article><article class="panel"><div class="panel-head"><div><span class="kicker">REVIEW POLICY</span><h2>آلية المراجعة المقترحة</h2></div><span class="private-chip">إجراء منصف</span></div><ol class="steps"><li><b>استلام البلاغ</b><span>تسجيل الاسم وسبب الاعتراض.</span></li><li><b>مراجعة بشرية</b><span>التحقق من السياق والأدلة وتجنب البلاغات الكيدية.</span></li><li><b>اتخاذ إجراء مناسب</b><span>تعديل أو إزالة الاسم المخالف من نتائج مسمّينك عند ثبوت المخالفة.</span></li><li><b>إتاحة الاعتراض</b><span>مسار لتصحيح البلاغات الخاطئة.</span></li></ol><div class="notice warning">إزالة اسم من قاعدة مسمّينك لا تحذفه من جهات اتصال الأشخاص أو أجهزتهم.</div></article></div>
+    </section>
+
+    <section class="view" id="view-pro">
+      <div class="page-head"><div><span class="kicker">SUBSCRIPTION PLANS</span><h1>مستويات باقات مسمّينك</h1><p>أربع فئات بهوية موحدة: Basic وStandard وPro وElite. هذه معاينة للتصميم، وليست شاشة شراء أو اشتراك فعلي.</p></div><span class="pro-chip">4 TIERS</span></div>
+      <article class="plans-overview panel" aria-labelledby="plansOverviewTitle"><div class="panel-head"><div><span class="kicker">HIGH-QUALITY MEMBERSHIPS</span><h2 id="plansOverviewTitle">مستويات الاشتراك</h2></div><span class="status-chip">Basic · Standard · Pro · Elite</span></div><div class="plans-overview-stage"><img class="plans-overview-image" data-wsh-plans-overview alt="اللوحة المعتمدة لمستويات مسمّينك الأربع: Basic الأساسية، Standard القياسية، Pro الاحترافية، وElite النخبة" loading="lazy" decoding="async"><p class="plans-overview-status muted tiny" data-wsh-plans-status role="status" aria-live="polite">جارٍ تجهيز لوحة مستويات الباقات من موارد التطبيق المحلية…</p></div><p class="muted tiny plans-overview-disclaimer">تعرض اللوحة هوية المستويات فقط. الأسعار والاشتراكات والدفع وقفل المزايا ما زالت غير مفعّلة.</p></article>
+      <div class="pro-hero panel"><div class="plan-brand-pair" aria-label="هويتا باقتي مسمّينك Standard ومسمّينك Pro">
+          <div class="plan-brand standard">
+            <img src="./assets/msammeenek-app-icon.svg" alt="أيقونة مسمّينك — باقة Standard" loading="lazy" decoding="async">
+            <span>Standard</span>
+          </div>
+          <div class="plan-brand pro">
+            <img src="./assets/msammeenek-app-icon.svg" alt="أيقونة مسمّينك — باقة Pro الشاملة" loading="lazy" decoding="async">
+            <span>Pro · الشاملة</span>
+          </div>
+        </div><div><span class="kicker">محاكاة محلية فقط</span><h2>عرض توضيحي لمدة 7 أيام</h2><p>هذا عنصر تجريبي لشرح شكل إدارة الخطة مستقبلًا. لا يبدأ تجربة مجانية فعلية ولا يفتح خدمات إنتاجية أو ينشئ اشتراكًا.</p><button type="button" class="btn primary" id="startTrial">بدء محاكاة المدة لمدة 7 أيام</button><small class="muted block" id="trialFeedback">لا توجد عملية دفع أو اشتراك حقيقي في هذا النموذج.</small></div></div>
+      <div class="notice info"><b>تنبيه توفر:</b> القائمة التالية تصور مقترح للخطة، وليست إثباتًا أن كل خدمة تعمل الآن. حالة كل ميزة ومصدرها وحدودها موضحة في صفحاتها، ولا يوجد دفع أو قفل ميزات فعلي في هذا النموذج.</div><div class="two-col pro-details"><article class="panel"><div class="panel-head"><div><span class="kicker">PRO PLAN PREVIEW</span><h2>الميزات المقترحة ضمن الخطة</h2></div></div><ul class="check-list"><li>البحث عن رقم واسم</li><li>أسماء العرض المرتبطة بالرقم ومصادرها وحدودها</li><li>مسمّينك Insight وإحصاءات نمط التفاعل</li><li>تحليل المحادثة بنص يختاره المستخدم</li><li>التصنيفات الشخصية ومؤشر الإلحاح</li><li>تنقية الأسماء والبلاغات</li><li>خدمات الحماية وإدارة الأرقام المتاحة</li><li>إزالة الإعلانات من جميع واجهات مسمّينك</li><li>تحديثات وتحسينات Pro</li></ul></article><article class="panel"><div class="panel-head"><div><span class="kicker">PRICE & RENEWAL</span><h2>السعر والتجديد</h2></div></div><div class="price-placeholder"><b>لم يُحدد السعر بعد</b><span>لن نعرض سعراً افتراضياً أو نبدأ تحصيلاً قبل اعتماد السعر النهائي.</span></div><label class="toggle-line"><span><b>معاينة خيار التجديد</b><small>اختيار محلي للتوضيح فقط، لا ينشئ تجديدًا فعليًا.</small></span><input type="checkbox" id="autoRenew"></label><div class="notice info">قبل الإطلاق يجب عرض السعر، مدة الاشتراك، تاريخ بدء الدفع، آلية الإلغاء، وأي ضرائب أو رسوم قبل تأكيد الشراء.</div><button type="button" class="btn secondary full" id="simulateExpiry">محاكاة انتهاء مدة العرض</button><p class="muted tiny" id="subscriptionStatus">حالة الاشتراك: لم تبدأ التجربة في هذا النموذج.</p></article></div>
+    </section>
+
+    <section class="view" id="view-privacy">
+      <div class="page-head"><div><span class="kicker">TRUTH. CLARITY. PRIVACY.</span><h1>الخصوصية والشفافية</h1><p>نعرض الحقيقة بقدر ما نعرفها، ونوضح بصدق ما لا نعرفه.</p></div><span class="trust-chip">ثقة المستخدم أولاً</span></div>
+      <div class="trust-grid"><article class="panel"><span class="trust-icon">✓</span><h3>لا وعود بلا دليل</h3><p>لا نقدم اسماً محتملاً على أنه هوية مؤكدة، ولا نخمن موقع الهاتف.</p></article><article class="panel"><span class="trust-icon">▣</span><h3>خصوصية تحت تحكمك</h3><p>التصنيفات الشخصية لا تتحول إلى أحكام عامة ولا تستخدم للإعلانات.</p></article><article class="panel"><span class="trust-icon">◇</span><h3>لا دفع قبل الوضوح</h3><p>لا توجد تجربة أو اشتراك فعلي الآن. لن نفعّل الدفع أو التجديد قبل إعلان الشروط كاملة.</p></article><article class="panel"><span class="trust-icon">◎</span><h3>مراجعة عادلة</h3><p>بلاغات الأسماء لا تؤدي إلى إزالة آلية دون تحقق ومسار اعتراض.</p></article></div>
+      <article class="panel privacy-rights-panel">
+        <div class="panel-head"><div><span class="kicker">PRIVACY RIGHTS CENTER</span><h2>مركز حقوق الخصوصية</h2></div><span class="status-chip">معاينة محلية</span></div>
+        <p class="muted small">استكشف أنواع الطلبات التي ينبغي أن تدعمها الخدمة: الاطلاع، التصحيح، الحذف، الاعتراض، سحب مساهمة، والاستفسار عن المصدر.</p>
+        <div class="form-grid">
+          <label for="privacyRequestType">نوع الطلب<select id="privacyRequestType" class="contribution-select"></select></label>
+          <label for="privacyRequestScope">نطاق البيانات<select id="privacyRequestScope" class="contribution-select"></select></label>
+        </div>
+        <label class="contribution-check" for="privacyRequestAcknowledged"><input id="privacyRequestAcknowledged" type="checkbox"> أفهم أن هذه معاينة تعليمية لا ترسل طلبًا ولا تمنح رقم متابعة.</label>
+        <button type="button" class="btn secondary" id="previewPrivacyRequest">معاينة خطوات الطلب</button>
+        <div id="privacyRequestPreviewResult" class="privacy-request-preview-result" role="status" aria-live="polite" hidden></div>
+      </article>
+      <article class="panel privacy-panel"><div class="panel-head"><div><span class="kicker">DATA CONTROL</span><h2>بيانات هذا النموذج</h2></div></div><p>كل المعلومات والأرقام والأسماء ومؤشرات التواصل الظاهرة هنا مصطنعة للاختبار. لا يوجد Firebase أو قاعدة بيانات سحابية أو اتصال بسجل الهاتف أو حساب WhatsApp أو خادم أو بوابة دفع. خدمة فتح المحادثة تستخدم رابط wa.me بالرقم الذي تدخله فقط؛ لا تقرأ المحادثات أو ترسل الرسائل. بيانات سجل الفتح مؤقتة داخل جلسة المتصفح.</p><button type="button" class="btn danger" id="resetDemo">إعادة ضبط بيانات النموذج</button><div class="notice info">في النسخة الفعلية، يلزم تحديد أساس المعالجة، وموافقة واضحة عند الحاجة، وتقليل البيانات، وتأمينها، وتوفير الحذف وحقوق صاحب البيانات وفق الأنظمة السعودية وسياسات المنصات.</div></article>
+    </section>
+
+    <footer><b>مسمّينك</b><span>اكتشف. تعرّف. تحكّم.</span><span>نموذج أولي — لا يتصل بخدمات فعلية</span></footer>
+  </main>
+</div>
+<script>
+(function (root) {
+  'use strict';
+  const DEFAULTS = Object.freeze({
+    windowHours: 24,
+    minAttempts: 5,
+    shortCallSeconds: 20,
+    minUnanswered: 3,
+    minShortCalls: 3,
+    minShortRatio: 0.6,
+    minMessageCount: 12,
+    minMessageBursts: 3
+  });
+
+  function number(value, fallback = 0) {
+    const n = Number(value);
+    return Number.isFinite(n) ? n : fallback;
+  }
+
+  function normalizeCall(call) {
+    if (!call || typeof call !== 'object') return null;
+    const timestamp = typeof call.time === 'number' ? call.time : Date.parse(call.time);
+    const duration = Math.max(0, Math.floor(number(call.durationSeconds)));
+    if (!Number.isFinite(timestamp)) return null;
+    const direction = ['incoming', 'outgoing'].includes(call.direction) ? call.direction : 'unknown';
+    const status = ['answered', 'missed', 'rejected', 'blocked'].includes(call.status) ? call.status : 'unknown';
+    return { timestamp, direction, status, duration: status === 'answered' ? duration : 0 };
+  }
+
+  function analyzeContact(rawCalls = [], rawMessages = [], options = {}) {
+    const now = options.now === undefined ? Date.now() : Number(options.now);
+    if (!Number.isFinite(now)) throw new TypeError('options.now must be a valid timestamp');
+    const cfg = { ...DEFAULTS, ...(options.thresholds || {}) };
+    const calls = rawCalls.map(normalizeCall).filter(Boolean).filter(c => c.timestamp <= now);
+    const messages = rawMessages.map(m => ({
+      timestamp: typeof m.time === 'number' ? m.time : Date.parse(m.time),
+      direction: ['incoming', 'outgoing'].includes(m.direction) ? m.direction : 'unknown'
+    })).filter(m => Number.isFinite(m.timestamp) && m.timestamp <= now);
+    const start = now - cfg.windowHours * 3600000;
+    const recentCalls = calls.filter(c => c.timestamp >= start);
+    const recentMessages = messages.filter(m => m.timestamp >= start);
+    const answered = calls.filter(c => c.status === 'answered');
+    const incoming = calls.filter(c => c.direction === 'incoming');
+    const outgoing = calls.filter(c => c.direction === 'outgoing');
+    const missed = calls.filter(c => c.status === 'missed');
+    const rejected = calls.filter(c => c.status === 'rejected');
+    const totalSeconds = answered.reduce((sum, c) => sum + c.duration, 0);
+    const short = answered.filter(c => c.duration > 0 && c.duration <= cfg.shortCallSeconds);
+    const recentUnanswered = recentCalls.filter(c => ['missed', 'rejected'].includes(c.status));
+    const recentShort = recentCalls.filter(c => c.status === 'answered' && c.duration > 0 && c.duration <= cfg.shortCallSeconds);
+    const messageBursts = recentMessages.length >= 2 ? Math.max(0, Math.floor(recentMessages.length / 4)) : 0;
+    const shortRatio = recentCalls.length ? recentShort.length / Math.max(1, recentCalls.filter(c => c.status === 'answered').length) : 0;
+
+    let score = 0;
+    if (recentCalls.length >= cfg.minAttempts) score += Math.min(35, (recentCalls.length - cfg.minAttempts + 1) * 7);
+    if (recentUnanswered.length >= cfg.minUnanswered) score += Math.min(30, recentUnanswered.length * 5);
+    if (recentShort.length >= cfg.minShortCalls && shortRatio >= cfg.minShortRatio) score += 20;
+    if (recentMessages.length >= cfg.minMessageCount) score += Math.min(15, Math.floor(recentMessages.length / 4));
+    score = Math.min(100, Math.round(score));
+
+    const evidence = [];
+    if (recentCalls.length >= cfg.minAttempts) evidence.push(`${recentCalls.length} محاولات اتصال خلال آخر ${cfg.windowHours} ساعة`);
+    if (recentUnanswered.length >= cfg.minUnanswered) evidence.push(`${recentUnanswered.length} مكالمات فائتة أو مرفوضة في الفترة نفسها`);
+    if (recentShort.length >= cfg.minShortCalls && shortRatio >= cfg.minShortRatio) evidence.push(`${recentShort.length} مكالمات مجابة قصيرة (≤ ${cfg.shortCallSeconds} ثانية)`);
+    if (recentMessages.length >= cfg.minMessageCount) evidence.push(`${recentMessages.length} رسالة خلال آخر ${cfg.windowHours} ساعة`);
+
+    return {
+      totalCalls: calls.length,
+      incoming: incoming.length,
+      outgoing: outgoing.length,
+      missed: missed.length,
+      rejected: rejected.length,
+      answered: answered.length,
+      totalTalkSeconds: totalSeconds,
+      averageTalkSeconds: answered.length ? Math.round(totalSeconds / answered.length) : 0,
+      shortAnswered: short.length,
+      totalMessages: messages.length,
+      incomingMessages: messages.filter(m => m.direction === 'incoming').length,
+      outgoingMessages: messages.filter(m => m.direction === 'outgoing').length,
+      recentCalls: recentCalls.length,
+      recentMessages: recentMessages.length,
+      messageBursts,
+      urgencyScore: score,
+      urgencyLevel: score >= 70 ? 'مرتفع' : score >= 40 ? 'متوسط' : 'منخفض',
+      evidence
+    };
+  }
+
+  function trialState(startedAt, now = Date.now()) {
+    if (!startedAt) return { active: false, expired: false, daysRemaining: 7, status: 'not_started' };
+    const duration = 7 * 24 * 60 * 60 * 1000;
+    const remaining = Math.max(0, startedAt + duration - now);
+    const daysRemaining = Math.ceil(remaining / (24 * 60 * 60 * 1000));
+    return { active: remaining > 0, expired: remaining <= 0, daysRemaining, status: remaining > 0 ? 'trial' : 'expired' };
+  }
+
+  const api = { DEFAULTS, analyzeContact, trialState };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  root.WshCore = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+
+</script><script>
+(function () {
+  'use strict';
+  const $ = (selector) => document.querySelector(selector);
+  const $$ = (selector) => [...document.querySelectorAll(selector)];
+  const core = window.WshCore;
+  if (!core) throw new Error('WshCore was not loaded.');
+
+  const now = Date.now();
+  const seedCalls = [
+    ...Array.from({ length: 12 }, (_, i) => ({ time: now - (i * 73 + 16) * 60000, direction: 'incoming', status: i % 3 === 0 ? 'missed' : 'answered', durationSeconds: i % 3 === 0 ? 0 : [11, 43, 188, 76, 19, 312, 95, 240, 23, 156, 360, 81][i] })),
+    ...Array.from({ length: 6 }, (_, i) => ({ time: now - (i * 190 + 47) * 60000, direction: 'outgoing', status: 'answered', durationSeconds: [93, 241, 420, 37, 181, 128][i] }))
+  ];
+  const seedMessages = Array.from({ length: 46 }, (_, i) => ({ time: now - (i * 29 + 3) * 60000, direction: i % 4 === 0 ? 'outgoing' : 'incoming' }));
+  const state = {
+    calls: seedCalls.slice(),
+    messages: seedMessages.slice(),
+    searchMode: 'number',
+    trialStartedAt: null,
+    autoRenew: false,
+    demoExpired: false,
+    reports: []
+  };
+  let activeView = 'home';
+
+  function announce(message, kind = 'info') {
+    const feedback = $('#appFeedback');
+    if (!feedback) return;
+    feedback.textContent = message;
+    feedback.className = 'app-feedback' + (kind === 'warning' ? ' warning' : '');
+    feedback.hidden = false;
+  }
+
+  const formatDuration = (seconds) => {
+    const s = Math.max(0, Math.floor(seconds));
+    const m = Math.floor(s / 60);
+    return m ? `${m} د ${s % 60} ث` : `${s} ث`;
+  };
+
+  function renderTrial() {
+    const t = core.trialState(state.trialStartedAt);
+    let title = 'معاينة Pro';
+    let mini = 'محاكاة محلية — لا اشتراك';
+    let status = 'حالة المنتج: لا توجد تجربة مجانية أو اشتراك أو عملية دفع فعلية في هذا النموذج.';
+    let feedback = 'هذا عرض تفاعلي محلي فقط. لا ينشئ حسابًا أو اشتراكًا ولا يخصم أي مبلغ.';
+
+    if (state.demoExpired || t.expired) {
+      title = 'انتهت محاكاة المدة';
+      mini = 'لا يوجد قفل أو دفع';
+      status = 'انتهت المحاكاة التوضيحية فقط. لا يوجد اشتراك فعلي، ولا تتغير صلاحية الخدمات في هذا النموذج.';
+      feedback = 'انتهى عرض المدة التجريبي داخل الصفحة فقط. لم يتم تحصيل أي مبلغ ولم يتم قفل أي خدمة.';
+    } else if (state.trialStartedAt && t.active) {
+      title = 'المحاكاة جارية';
+      mini = `${t.daysRemaining} أيام متبقية — عرض محلي`;
+      status = `محاكاة محلية: المتبقي ${t.daysRemaining} أيام. لا يوجد اشتراك أو دفع فعلي.`;
+      feedback = `بدأت محاكاة مدة العرض فقط. المتبقي ${t.daysRemaining} أيام؛ لا تُفعّل مزايا مدفوعة ولا تخصم مبلغًا.`;
+    }
+
+    $('#trialMiniTitle').textContent = title;
+    $('#trialMiniText').textContent = mini;
+    $('#subscriptionStatus').textContent = status;
+    $('#trialFeedback').textContent = feedback;
+    $('#autoRenew').checked = state.autoRenew;
+    $('#startTrial').disabled = Boolean(state.trialStartedAt) && !state.demoExpired;
+    $('#startTrial').textContent = state.trialStartedAt && !state.demoExpired
+      ? 'المحاكاة مفعّلة لهذه الجلسة'
+      : 'بدء محاكاة المدة لمدة 7 أيام';
+    $('#startTrial').classList.toggle('disabled', $('#startTrial').disabled);
+  }
+
+  function navigate(view) {
+    const valid = ['home', 'lookup', 'whatsapp', 'insight', 'visitors', 'moderation', 'pro', 'privacy'];
+    if (!valid.includes(view)) return;
+    activeView = view;
+    $$('.view').forEach(el => el.classList.toggle('active', el.id === `view-${view}`));
+    document.querySelectorAll('.nav-item').forEach(el => {
+      const active = el.dataset.view === view;
+      el.classList.toggle('active', active);
+      if (active) el.setAttribute('aria-current', 'page');
+      else el.removeAttribute('aria-current');
+    });
+    const names = { home: 'لوحة التحكم', lookup: 'كاشف الأرقام', whatsapp: 'فتح واتساب بدون حفظ', insight: 'سجل تفاعل المتصل', visitors: 'من زار ملفك؟', moderation: 'تنقية الأسماء', pro: 'مستويات باقات مسمّينك', privacy: 'الخصوصية والشفافية' };
+    $('#crumb').innerHTML = `الرئيسية <span>/</span> ${names[view]}`;
+    if (view === 'insight') renderInsight();
+    if (view === 'pro') renderTrial();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  const aiImpressionSamples = {
+    insufficient: {
+      sample: '«مرحباً، كيف حالك؟» — عينة قصيرة جدًا.',
+      label: 'بيانات غير كافية', sampleStatus: 'مثال ثابت',
+      evidence: 'لا توجد مؤشرات لغوية كافية لتكوين انطباع مسؤول.',
+      caution: 'النتيجة الصحيحة أحيانًا هي الامتناع عن التصنيف. لا يحوّل مسمّينك نقص البيانات إلى تخمين.'
+    },
+    interested: {
+      sample: '«كيف كان اجتماعك؟ هل انتهى الأمر كما كنت تتمنى؟ أخبرني عندما تتفرغ.»',
+      label: 'اهتمام ظاهر في الكلام', sampleStatus: 'مثال ثابت',
+      evidence: 'أسئلة متابعة، وتذكّر موضوع سابق، وإتاحة مساحة للطرف الآخر للرد.',
+      caution: 'قد تعكس هذه العبارات اهتمامًا في هذا السياق، لكنها لا تثبت مشاعر ثابتة أو نية عاطفية.'
+    },
+    jealous: {
+      sample: '«أشعر بالانزعاج عندما تتحدث مع ذلك الشخص، وأريد أن أفهم ما يحدث.»',
+      label: 'مؤشرات غيرة في الكلام', sampleStatus: 'مثال ثابت',
+      evidence: 'عبارة صريحة عن الانزعاج مرتبطة بتواصل الطرف الآخر مع شخص آخر.',
+      caution: 'هذا وصف لعبارات العينة فقط؛ لا يثبت الحب ولا يبرر التملك أو التحكم أو التضييق.'
+    },
+    respectful: {
+      sample: '«أقدّر وقتك، خذ راحتك في الرد، وشكرًا لأنك وضحت لي وجهة نظرك.»',
+      label: 'أسلوب راقٍ ومحترم', sampleStatus: 'مثال ثابت',
+      evidence: 'لغة تقدير، واحترام للوقت، وعدم الضغط للحصول على رد فوري.',
+      caution: 'نصف أسلوب الرسائل الظاهر في العينة، لا نحكم على قيمة الشخص أو أخلاقه عمومًا.'
+    },
+    hesitant: {
+      sample: '«ربما، لست متأكدًا الآن. دعني أفكر وأعود إليك لاحقًا.»',
+      label: 'تردد ظاهر في الصياغة', sampleStatus: 'مثال ثابت',
+      evidence: 'استخدام عبارات عدم التأكد وتأجيل اتخاذ القرار.',
+      caution: 'قد يكون السبب انشغالًا أو حاجة إلى وقت أو نقص معلومات؛ لا نستنتج شخصية مترددة من رسالة واحدة.'
+    }
+  };
+
+  function renderAiImpression(key = $('#aiImpressionScenario').value) {
+    const result = aiImpressionSamples[key] || aiImpressionSamples.insufficient;
+    $('#aiSampleText').textContent = 'العينة: ' + result.sample;
+    $('#aiImpressionLabel').textContent = result.label;
+    $('#aiImpressionSampleStatus').textContent = result.sampleStatus;
+    $('#aiImpressionEvidence').textContent = 'المؤشرات التي اعتمد عليها المثال: ' + result.evidence;
+    $('#aiImpressionCaution').textContent = 'حدود الانطباع: ' + result.caution + ' هذه نتيجة توضيحية ثابتة لنص مصطنع؛ ليست نموذج ذكاء اصطناعي ولا تحليلًا فعليًا لمحادثة حقيقية.';
+  }
+
+  function renderInsight() {
+    const metrics = core.analyzeContact(state.calls, state.messages);
+    $('#mCalls').textContent = metrics.totalCalls;
+    $('#mDuration').textContent = formatDuration(metrics.totalTalkSeconds);
+    $('#mMessages').textContent = metrics.totalMessages;
+    $('#mUrgency').textContent = `${metrics.urgencyScore}/100`;
+    $('#mUrgencyLevel').textContent = `${metrics.urgencyLevel} — توضيحي`;
+    $('#scoreValue').textContent = metrics.urgencyScore;
+    $('#suggestionTitle').textContent = metrics.urgencyLevel === 'مرتفع' ? 'نشاط تواصل مرتفع' : metrics.urgencyLevel === 'متوسط' ? 'نشاط تواصل متوسط' : 'نشاط تواصل منخفض';
+    $('#suggestionDetail').textContent = 'هذا وصف لكثافة النشاط فقط، ولا يحدد نية المتصل أو حالته النفسية.';
+    const evidence = metrics.evidence.length ? metrics.evidence : ['لا توجد مؤشرات كافية لاقتراح تصنيف نمط مرتفع.'];
+    $('#evidenceList').innerHTML = evidence.map(x => `<span>• ${escapeHtml(x)}</span>`).join('');
+    $('#ignoreSuggestion').textContent = 'مؤشر الكثافة يصف عدد الأحداث المسجلة فقط؛ لا يوصي بتجاهل الرقم ولا يستنتج نية صاحبه.';
+    renderAiImpression();
+  }
+
+  function escapeHtml(value) {
+    return String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  function changeSearchMode(mode, { focus = true } = {}) {
+    state.searchMode = mode;
+    document.querySelectorAll('.seg').forEach(b => {
+      const active = b.dataset.searchMode === mode;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    const numberExamples = $('#numberLookupExamples');
+    const nameExamples = $('#nameLookupExamples');
+    if (numberExamples) numberExamples.hidden = mode !== 'number';
+    if (nameExamples) nameExamples.hidden = mode !== 'name';
+    $('#searchLabel').textContent = mode === 'number' ? 'أدخل رقم الهاتف' : 'أدخل الاسم';
+    $('#searchInput').placeholder = mode === 'number' ? 'مثال: 05X XXX XXXX' : 'مثال: اسم شخص أو جهة';
+    $('#searchHint').textContent = mode === 'number' ? 'لا تستخدم رقماً حقيقياً في هذا النموذج.' : 'النتائج الظاهرة أمثلة اصطناعية وليست سجلاً حقيقياً.';
+    $('#searchInput').value = '';
+    if (focus) $('#searchInput').focus();
+  }
+
+  function renderSearchResult(query) {
+    const panel = $('#searchResult');
+    if (window.WshLookupDemo && typeof window.WshLookupDemo.render === 'function') {
+      void window.WshLookupDemo.render(query, state.searchMode);
+      return;
+    }
+    panel.innerHTML = '<div class="empty-state"><span>!</span><b>محرك المعاينة غير جاهز</b><p>تعذر تحميل ملف محاكاة البحث. لم يتم إجراء استعلام.</p></div>';
+  }
+
+  function resetDemo() {
+    state.calls = seedCalls.map(call => ({ ...call }));
+    state.messages = seedMessages.map(message => ({ ...message }));
+    state.searchMode = 'number';
+    state.trialStartedAt = null;
+    state.autoRenew = false;
+    state.demoExpired = false;
+    state.reports = [];
+
+    $('#callForm')?.reset();
+    $('#messageForm')?.reset();
+    $('#aiImpressionForm')?.reset();
+    $('#reportForm')?.reset();
+    $('#searchInput').value = '';
+    changeSearchMode('number', { focus: false });
+
+    window.WshLookupDemo?.reset();
+    window.WshContributionPreview?.reset();
+    window.WshPrivacyRequestDemo?.reset();
+    window.WshModerationReviewDemo?.reset();
+    window.WshMessageInsightDemo?.reset();
+    window.WshConversationAnalyzerDemo?.reset();
+    window.WshModerationDemo?.reset();
+    window.WshWhatsAppDirectChat?.reset();
+
+    renderInsight();
+    renderTrial();
+    announce('تمت إعادة ضبط البحث والمعاينات والسيناريوهات والنماذج وصندوق البلاغات محليًا.');
+  }
+
+  // Navigation
+  document.querySelectorAll('.nav-item').forEach(btn => btn.addEventListener('click', () => navigate(btn.dataset.view)));
+  document.querySelectorAll('[data-goto]').forEach(btn => btn.addEventListener('click', () => {
+    navigate(btn.dataset.goto);
+    if (btn.dataset.searchModeTarget && activeView === 'lookup') changeSearchMode(btn.dataset.searchModeTarget);
+  }));
+  document.querySelectorAll('[data-home-link]').forEach(link => link.addEventListener('click', event => {
+    event.preventDefault();
+    navigate('home');
+  }));
+  document.querySelectorAll('.seg').forEach((btn, index, buttons) => {
+    btn.addEventListener('click', () => changeSearchMode(btn.dataset.searchMode));
+    btn.addEventListener('keydown', event => {
+      let nextIndex = index;
+      if (event.key === 'ArrowLeft') nextIndex = Math.min(buttons.length - 1, index + 1);
+      else if (event.key === 'ArrowRight') nextIndex = Math.max(0, index - 1);
+      else if (event.key === 'Home') nextIndex = 0;
+      else if (event.key === 'End') nextIndex = buttons.length - 1;
+      else return;
+      event.preventDefault();
+      buttons[nextIndex].focus();
+      buttons[nextIndex].click();
+    });
+  });
+
+  $('#searchForm').addEventListener('submit', e => { e.preventDefault(); renderSearchResult($('#searchInput').value); });
+  const accountDialog = $('#accountDialog');
+  $('#avatarDialogButton')?.addEventListener('click', () => accountDialog?.showModal());
+  $('#closeAccountDialog')?.addEventListener('click', () => accountDialog?.close());
+  $('#accountPrivacyButton')?.addEventListener('click', () => {
+    accountDialog?.close();
+    navigate('privacy');
+  });
+  $('#aiImpressionForm').addEventListener('submit', e => {
+    e.preventDefault();
+    renderAiImpression($('#aiImpressionScenario').value);
+  });
+  $('#callForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const duration = Number($('#callDuration').value);
+    if (!Number.isInteger(duration) || duration < 0 || duration > 7200) { announce('أدخل مدة صحيحة بين 0 و7200 ثانية.', 'warning'); return; }
+    state.calls.unshift({ time: Date.now(), direction: $('#callDirection').value, status: $('#callStatus').value, durationSeconds: duration });
+    renderInsight(); announce('أُضيفت مكالمة تجريبية محليًا إلى النموذج.');
+  });
+  $('#messageForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const count = Number($('#messageCount').value);
+    if (!Number.isInteger(count) || count < 1 || count > 100) { announce('أدخل عددًا صحيحًا بين 1 و100.', 'warning'); return; }
+    for (let i = 0; i < count; i++) state.messages.unshift({ time: Date.now() - i * 1000, direction: $('#messageDirection').value });
+    renderInsight(); announce(`أُضيفت ${count} رسالة تجريبية محليًا. لم يتم الاتصال بواتساب.`);
+  });
+  $('#startTrial').addEventListener('click', () => {
+    if (state.trialStartedAt && !state.demoExpired) return;
+    state.trialStartedAt = Date.now(); state.demoExpired = false; renderTrial();
+     $('#trialFeedback').textContent = 'بدأت محاكاة عرض لمدة 7 أيام داخل هذه الصفحة فقط. لا يوجد اشتراك أو فتح مزايا مدفوعة أو خصم مبلغ.';
+  });
+  $('#autoRenew').addEventListener('change', e => {
+    state.autoRenew = e.target.checked;
+    $('#subscriptionStatus').textContent = `اختيار تجريبي محلي لخيار التجديد: ${state.autoRenew ? 'محدد' : 'غير محدد'}. لا ينشئ تجديدًا أو اشتراكًا ولا يُرسل أو يُحفظ.`;
+  });
+  $('#simulateExpiry').addEventListener('click', () => {
+    state.demoExpired = true; state.trialStartedAt = state.trialStartedAt || Date.now() - 8 * 86400000; renderTrial();
+    $('#trialFeedback').textContent = 'هذه محاكاة لانتهاء مدة العرض داخل الصفحة فقط. لا يوجد قفل للخدمات أو اشتراك أو دفع؛ سعر وشروط أي خطة مستقبلية لم تُعتمد بعد.';
+  });
+  $('#resetDemo').addEventListener('click', resetDemo);
+
+  renderInsight(); renderTrial();
+})();
+
+</script>
+<script type="module" src="./src/insight/demo-ui.mjs"></script>
+<script type="module" src="./src/insight/conversation-analyzer-ui.mjs"></script>
+<script type="module" src="./src/lookup/demo-ui.mjs"></script>
+<script type="module" src="./src/lookup/contribution-preview-ui.mjs"></script>
+<script type="module" src="./src/privacy/privacy-request-preview-ui.mjs"></script>
+<script type="module" src="./src/moderation/moderation-review-preview-ui.mjs"></script>
+<script type="module" src="./src/moderation/report-queue-ui.mjs"></script>
+<script type="module" src="./src/whatsapp/direct-chat-ui.mjs"></script>
+<script>
+(function loadWshPlansOverview() {
+  const image = document.querySelector('[data-wsh-plans-overview]');
+  const status = document.querySelector('[data-wsh-plans-status]');
+  if (!image) return;
+
+  const paths = [
+    './assets/wsh-subscription-plans.parts/part-01.txt',
+    './assets/wsh-subscription-plans.parts/part-02.txt',
+    './assets/wsh-subscription-plans.parts/part-03.txt',
+    './assets/wsh-subscription-plans.parts/part-04.txt'
+  ];
+
+  Promise.all(paths.map(async (path) => {
+    const response = await fetch(path, { cache: 'force-cache' });
+    if (!response.ok) throw new Error('Plans artwork resource unavailable');
+    return (await response.text()).trim();
+  })).then((chunks) => {
+    const encoded = chunks.join('');
+    const binary = atob(encoded);
+    const bytes = new Uint8Array(binary.length);
+    for (let index = 0; index < binary.length; index += 1) {
+      bytes[index] = binary.charCodeAt(index);
+    }
+
+    const artwork = new Blob([bytes], { type: 'image/webp' });
+    const objectUrl = URL.createObjectURL(artwork);
+    image.onload = () => {
+      if (status) status.remove();
+    };
+    image.onerror = () => {
+      URL.revokeObjectURL(objectUrl);
+      if (status) status.textContent = 'تعذر عرض لوحة الباقات. أعد فتح الصفحة وحاول مجددًا.';
+    };
+    image.src = objectUrl;
+  }).catch(() => {
+    if (status) status.textContent = 'تعذر تحميل لوحة الباقات من موارد التطبيق المحلية.';
+  });
+})();
+</script>
+</body></html>
